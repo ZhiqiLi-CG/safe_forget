@@ -1,0 +1,50 @@
+{
+  "datasets": {
+    "WorldMemArena": {
+      "hf_dataset": "LCZZZZ/WorldMemArena",
+      "revision": "e2148757921fc7e2d66d8ed899823b763227c341",
+      "dir": "WorldMemArena_json",
+      "json_sha256": "scripts/asset_hashes/WorldMemArena_json.sha256",
+      "json_files": 462,
+      "png_files": 15595,
+      "png_manifest_sha256": "82b5ca467b9b75469dc4f5909746e0358605e79cb9aee132ed5ffe64f408d4d0",
+      "note": "461 sample files plus small_ids.json; png_manifest_sha256 is the sha256 of the path-sorted `sha256sum` listing of all PNG files (checked with VERIFY_IMAGES=1)"
+    },
+    "MemEye": {
+      "hf_dataset": "MemEyeBench/MemEye",
+      "revision": "f139f89d08bf0f66986153b5ff010cac24ba383d",
+      "dir": "MemEye",
+      "sha256": "scripts/asset_hashes/MemEye.sha256",
+      "note": "data/dialog (28 JSON files; the experiments read the 8 closed-form scenes) and data/image (495 files)"
+    }
+  },
+  "local_models": {
+    "qwen36-27b": {
+      "hf_repo": "Qwen/Qwen3.6-27B",
+      "revision": "6a9e13bd6fc8f0983b9b99948120bc37f49c13e9",
+      "dir": "Qwen3.6-27B", "port": 8000, "max_model_len": 32768, "gpus": 1,
+      "sha256": "scripts/asset_hashes/Qwen3.6-27B.sha256",
+      "serve_args": "--default-chat-template-kwargs '{\"enable_thinking\": false}'",
+      "note": "pin this revision: later upstream commits changed the chat template"
+    },
+    "gemma-4-31b-it": {
+      "hf_repo": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+      "dir": "gemma-4-31B-it", "port": 8002, "max_model_len": 32768, "gpus": 2,
+      "sha256": "scripts/asset_hashes/gemma-4-31B-it.sha256",
+      "serve_args": "--tensor-parallel-size 2"
+    },
+    "qwen3-vl-2b-instruct": {
+      "hf_repo": "Qwen/Qwen3-VL-2B-Instruct",
+      "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+      "dir": "Qwen3-VL-2B-Instruct", "port": 8012, "max_model_len": 16384, "gpus": 1,
+      "sha256": "scripts/asset_hashes/Qwen3-VL-2B-Instruct.sha256"
+    }
+  },
+  "serving": {
+    "backend": "vLLM 0.34.0, OpenAI-compatible /v1/chat/completions",
+    "flags": "--dtype bfloat16 --max-num-seqs 64 --gpu-memory-utilization 0.95",
+    "decoding": "temperature 0 without a seed, except the best-of-5 route-leak attacks (temperature 0.7)"
+  },
+  "openai_models": ["gpt-4o-2024-11-20", "gpt-5.4-mini-2026-03-17"]
+}

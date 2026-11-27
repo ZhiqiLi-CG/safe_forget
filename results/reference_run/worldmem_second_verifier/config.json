@@ -1,0 +1,13 @@
+{
+  "allow_empty_api_key": true,
+  "certificate_traces": "<RUN_DIR>/worldmem_certificate/traces.jsonl",
+  "disable_thinking": true,
+  "endpoint": "http://127.0.0.1:8000/v1",
+  "max_rows": 0,
+  "max_tokens": 128,
+  "model": "qwen36-27b",
+  "prompt_version": "safeforget_independent_second_verifier_v1",
+  "retries": 3,
+  "timeout": 60.0,
+  "workers": 4
+}

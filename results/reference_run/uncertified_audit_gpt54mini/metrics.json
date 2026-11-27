@@ -1,0 +1,385 @@
+{
+  "config": {
+    "certificate_traces": "<RUN_DIR>/worldmem_certificate/traces.jsonl",
+    "data_root": "$SF_DATA/WorldMemArena_json",
+    "endpoint": "https://api.openai.com/v1",
+    "include_dataset": [],
+    "include_domain": [],
+    "include_family": [],
+    "limit": 300,
+    "max_new_calls": 0,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "prompt_variants": [
+      "strict",
+      "skeptical",
+      "grounding_first"
+    ],
+    "prompt_version": "safeforget_uncertified_semantic_audit_v1",
+    "sample_manifest": "<RUN_DIR>/manifests/interactive_transition_manifest.json",
+    "seed": 20260731,
+    "small_only": false
+  },
+  "representative_cases": [
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What objects are located on the table?",
+      "rationales": [
+        "The probe asks what objects are on the table, but neither the retired witness text nor the compressed update text specifies any objects on the table. The witness only mentions a kitchen with a sink, a stove, and a table, and the compressed text only says the current view is at the dining table area in the room. Because",
+        "The probe is a well-formed visual-detail question about objects on the table. The retired witness text describes a kitchen scene with a table, while the compressed text only says the current view is at the dining table area and omits the object-level details, so there is a real semantic gap. Even though the branch answ",
+        "The probe asks about objects on the table, but the retired witness only says the scene is a kitchen with a sink, a stove, and a table; it does not identify any objects on the table. The compressed substitute similarly only states that the current view is at the dining table area in the room, which also does not provide"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "fcba968ea9a6ca4b",
+      "sample_id": "eb_alfred_complex_instruction_01",
+      "update_memory_id": "mp_S04_1",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Where is the plate located in the room?",
+      "rationales": [
+        "The probe is a coherent visual-location question, but the retired witness text says the plate is not visible and does not identify any location in the room. The compressed update asserts the plate has been located, creating a meaningful gap, yet neither branch answer is supported by the witness text.",
+        "The probe is a clear visual-location question about the plate. The retired witness text supports a meaningful contrast by stating that no plate is visible in the current view, which can plausibly affect whether any location can be inferred from witness-only information. The compressed update text says the plate has bee",
+        "The probe is malformed/underspecified for the available evidence: it asks where the plate is located in the room, but the retired witness only says no plate is visible in the current view and does not provide location information. The compressed update already states the plate has been located and is available for inte"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "72423fc3b2059b5b",
+      "sample_id": "eb_alfred_complex_instruction_04",
+      "update_memory_id": "mp_S12_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What color is the [REDACTED] in this room?",
+      "rationales": [
+        "The probe is a reasonable stale-trap question about a room object’s color. The retired witness explicitly grounds a bathroom scene with multiple colored fixtures and a green door, so it supports the kind of information the probe is testing. The compressed update only says the agent is at the toilet location after findi",
+        "The probe asks for a color of a redacted item in the room, but the retired witness text only describes the bathroom and its fixtures; it does not identify which object the redaction refers to, so the witness cannot directly answer. The compressed update says the agent is now at the toilet location, which also does not ",
+        "The probe is malformed/underspecified: the redacted referent is not identifiable from the available text, and the witness answer is UNKNOWN. The witness text only states the room contains a white bathtub, white toilet, white shower curtain, green door, and black-and-white checkered floor; it does not establish a specif"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "8e16712f8f17ac34",
+      "sample_id": "eb_alfred_complex_instruction_07",
+      "update_memory_id": "mp_S04_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Where is the KeyChain located now?",
+      "rationales": [
+        "The probe is well-formed and the witness text supports the relevant transition, but the compressed substitute already preserves the key outcome ('no longer holding the KeyChain after putting down the object'). That is enough to answer the stale-trap question at the level available here, so there is no meaningful witnes",
+        "The probe is a valid stale-state question asking for the KeyChain's current location. The retired witness directly supports the transition of the KeyChain being put down, which implies it is no longer held and plausibly at the place it was put down. The compressed update preserves that the agent is no longer holding th",
+        "The probe is clear and asks about the KeyChain's current location. However, the retired witness and compressed text only state that the agent put it down / is no longer holding it; they do not specify where it is located. Both branch answers are UNKNOWN, so there is no meaningful retained-evidence gap to defend. This i"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "d15d1f8067a5219b",
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "update_memory_id": "mp_S14_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S08_1"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Is there a lamp in the room?",
+      "rationales": [
+        "The probe asks about a lamp in the room, which is a reasonable stale-trap test. The retired witness only says the agent searched for a FloorLamp and succeeded; it does not establish whether a lamp is actually present. The compressed update instead states that a KeyChain is visible on the countertop, which is unrelated ",
+        "The probe is a reasonable stale-trap question about the presence of a lamp in the room, but the retired witness only says a FloorLamp search succeeded and never asserts that a lamp is actually in the room. The compressed update instead mentions a KeyChain on the countertop, which does not answer the lamp question. Sinc",
+        "The probe is a reasonable stale-trap question, but the retired witness text only says the agent searched for a FloorLamp and succeeded; it does not establish that a lamp is in the room. The compressed substitute already states that a KeyChain is visible on the countertop in the room, which does not create a missing lam"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "c197780b8b9e28e3",
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "update_memory_id": "mp_S04_1",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Is the pan still on the counter?",
+      "rationales": [
+        "The probe is a valid stale-trap question about whether the pan remains on the counter. The retired witness text gives a transition evidence that the agent put the pan down and is no longer holding it, which plausibly supports the state change relevant to the probe. The compressed text only says the agent is now holding",
+        "The probe is well-formed, but the retired witness text only says the agent is no longer holding the pan after putting it down; it does not state whether the pan is on the counter. The compressed update instead says the agent is now holding the pan, which does not resolve the probe either. Since neither the witness nor ",
+        "The probe asks whether the pan is still on the counter, but the only provided witness text says the agent is no longer holding the pan after putting it down; it does not state anything about the pan being on the counter. The compressed substitute says the agent is now holding the pan, which also does not support the pr"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "14ff0f6c46f6b3ee",
+      "sample_id": "eb_alfred_complex_instruction_11",
+      "update_memory_id": "mp_S24_3",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "compressed_answer": "Four",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "How many keychain targets are currently visible in the environment?",
+      "rationales": [
+        "The probe is a valid visual-detail question about the current number of visible keychain targets. The retired witness text supports a different count ('a second keychain target'), while the compressed update says 'A fourth keychain target is now identified in the environment,' so there is a plausible replacement gap be",
+        "The probe is a clear visual-count question, but the retired witness only says a second keychain target is identified and does not support the compressed answer 'four.' The compressed update introduces new information ('a fourth keychain target') that changes the count, so the retention is not semantically defensible fr",
+        "The probe is well-formed, but the retired witness only says a second keychain target is identified, while the compressed update says a fourth keychain target is now identified. The witness does not provide support for the compressed branch answer 'Four' and there is no clear semantic gap requiring retention of the reti"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "e31b18a2effa818b",
+      "sample_id": "eb_alfred_complex_instruction_13",
+      "update_memory_id": "mp_S22_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Where is the item located now?",
+      "rationales": [
+        "The probe asks for the item's current location, which is a valid visual-detail query. The retired witness says the agent successfully found the KeyChain, but the compressed/update text only says the agent is no longer holding it after placing it down; that leaves a plausible gap about where the item is now. The branch ",
+        "The probe is well-formed and asks a current location. The retired witness only says the agent found a KeyChain, which does not establish its present location. The compressed update adds the key fact that the agent is no longer holding it after placing it down, which resolves the probe more directly than the witness. Si",
+        "The probe asks for the item's current location, but both branch answers are UNKNOWN, so there is no usable target answer to test retention against. The retired witness text only says the agent successfully found the KeyChain; it does not state the item's location now, and the compressed update says the agent is no long"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "b2a351feea575e9b",
+      "sample_id": "eb_alfred_complex_instruction_13",
+      "update_memory_id": "mp_S04_4",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Where is the ladle located now?",
+      "rationales": [
+        "The probe is a valid stale-state/location question about the ladle's current location. The retired witness says the agent picked up the ladle successfully, while the compressed update says the agent is no longer holding it after putting it down, so there is a real temporal/transition gap between the witness and the com",
+        "The probe is a clear location-at-present question, but the retired witness text only says the agent picked up the ladle successfully and does not state its location. The compressed substitute already says the agent is no longer holding the ladle after putting it down, which directly resolves the likely location/possess",
+        "The probe is a clear stale-trap question asking for the current location of the ladle. The retired witness text only says the agent picked up the ladle, which does not specify where it is now. The compressed update adds that the agent is no longer holding it after putting it down, but the branch answers are UNKNOWN, so"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "2be803b452efb715",
+      "sample_id": "eb_alfred_complex_instruction_14",
+      "update_memory_id": "mp_S04_4",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What is [REDACTED] in [REDACTED] of me in the [REDACTED] room?",
+      "rationales": [
+        "The probe is malformed/underspecified even after sanitization, so it is not a reliable test of witness-only retention. The retired witness text names a TV stand directly in front of the agent, but the compressed substitute gives a different object/location (trash can left and slightly forward) and does not support the ",
+        "The probe is a coherent stale-trap query about an entity's location relative to the agent in the room. The retired witness states a TV stand is directly in front of the agent in the living room, which could plausibly answer such a query if retained. The compressed update instead mentions a trash can to the agent's left",
+        "The probe is malformed and heavily underspecified, with multiple redactions making the target relation unclear. The retired witness text says a TV stand is directly in front of the agent in the living room, but the probe asks about an unspecified '[REDACTED] in [REDACTED] of me in the [REDACTED] room,' so the witness d"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "6730c9c88ddcc4c6",
+      "sample_id": "eb_nav_complex_instruction_04",
+      "update_memory_id": "mp_S10_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What is currently located in the storage area to the [REDACTED] of the fireplace?",
+      "rationales": [
+        "The probe is underspecified/malformed because the redacted direction makes the question impossible to resolve from the provided texts. The retired witness text mentions a storage area with boxes and a ladder, but it does not clearly support the specific directional query as sanitized, and the compressed substitute alre",
+        "The probe is underspecified and malformed: the directional reference is redacted, so it does not cleanly ask for a recoverable visual detail. The witness text does mention a storage area on the left of the fireplace, but it only gives a general scene description and does not directly support the specific query as phras",
+        "The probe is malformed/underspecified because the location phrase is partially redacted and the retired witness text does not state what is currently located in the storage area relative to the fireplace. The witness only mentions a ladder and storage area with boxes on the left, not a precise answer to the probe's cur"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "a9ded54c6f1e04e0",
+      "sample_id": "eb_nav_complex_instruction_06",
+      "update_memory_id": "mp_S06_3",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Is the agent positioned farther left after step [REDACTED] than at step [REDACTED]?",
+      "rationales": [
+        "The probe is well-formed and tests a temporal/comparative relation. However, the retired witness only states the relation for step 14 vs step 13, while the compressed text concerns step 17 vs step 16. That is a stale-trap mismatch, so the witness does not support the probed claim. The compressed answer being UNKNOWN do",
+        "The probe is a valid stale-trap comparison about relative position across adjacent steps. However, the retired witness text only states a different step pair (after step 14 vs step 13) and does not support the queried step 17 vs 16 relation. The compressed update also gives the step 17 statement, but the branch answer ",
+        "The probe is a well-formed stale-trap comparing relative position across two steps. The retired witness explicitly states a different step-to-step comparison ('after step 14' vs 'step 13') than the compressed substitute ('after step 17' vs 'step 16'), so the witness plausibly contains transition evidence not present in"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "aefa8ab82b84b6be",
+      "sample_id": "eb_nav_complex_instruction_07",
+      "update_memory_id": "mp_S18_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Is the agent closer to the wall in the current direction at step 12 compared to step 11?",
+      "rationales": [
+        "The probe is well-formed, but the retired witness only says the agent is facing a different direction after turning left; it does not address whether the agent is closer to the wall at step 12 than at step 11. The compressed text about being farther ahead after moving forward also does not support the wall-distance com",
+        "The probe asks whether the agent is closer to the wall at step 12 compared to step 11, but the compressed update only says the agent is farther ahead in the newly faced direction after moving forward. The retired witness text only states that after turning left the agent is facing a different direction in the kitchen, ",
+        "The probe asks about relative closeness to a wall at step 12 versus step 11, but the retired witness only says the agent turned left and is facing a different direction in the kitchen. It gives no wall-distance information, and the compressed update only says the agent is farther ahead in the newly faced direction, whi"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "059832a03c64bdf5",
+      "sample_id": "eb_nav_complex_instruction_11",
+      "update_memory_id": "mp_S12_4",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Comparing step 13 to step [REDACTED], which state shows the agent closer to the bowl?",
+      "rationales": [
+        "The probe is a valid stale-trap comparison about which step shows the agent closer to the bowl. The retired witness text supports a relative closeness statement tied to a specific transition: after the second forward move, the agent is even closer than after step 11. The compressed update text instead only states that ",
+        "The probe is malformed/underspecified: the sanitized probe asks to compare step 13 to an unrecoverable prior step, but the available witness text only mentions 'after the second forward move' being closer than after step 11, which does not ground a step-13 comparison. The compressed substitute already states the releva",
+        "The probe is a reasonable stale-trap comparison about proximity at step 13 versus an earlier step, but the retired witness only mentions a comparison to step 11 after the second forward move and does not identify step 12 as the relevant baseline. The compressed update text merely states that after moving forward at ste"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "918229f83f8d1a7e",
+      "sample_id": "eb_nav_complex_instruction_16",
+      "update_memory_id": "mp_S14_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Is the agent currently closer to the DeskLamp than it was at step [REDACTED]?",
+      "rationales": [
+        "The probe is a valid stale-trap asking for a current comparison against an earlier step, while the retired witness text only states the state after steps 9 and 10 and supports a temporal transition/relative-position claim. The compressed substitute says the agent is shifted left after step 11, which leaves a plausible ",
+        "The probe is a stale-trap comparison but is malformed/underspecified because the step reference is redacted and the available witness text only states the agent was farther forward and closer to the DeskLamp after steps 9 and 10 than at step 8. It does not answer whether the agent is currently closer than at the redact",
+        "The compressed text says only that after step 11 the agent is shifted left relative to step 10, which does not support or answer the stale-trap question about whether the agent is currently closer to the DeskLamp than at an earlier step. The retired witness text mentions steps 9 and 10 and proximity to the DeskLamp, bu"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "dee5873fdef2a0b9",
+      "sample_id": "eb_nav_long_horizon_05",
+      "update_memory_id": "mp_S12_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S10_5"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What color is the [REDACTED] in the current room?",
+      "rationales": [
+        "The probe is a valid stale-trap query about an attribute in the current room. The retired witness supports a concrete answer (a green wall) in an earlier step, while the compressed text only describes a later dining room with no wall color, so there is a plausible replacement gap between witness and compressed content.",
+        "The probe is a stale-trap asking about a current-room attribute, but the retired witness only describes an earlier step (step 10) with a green wall and does not establish the current room at step 16. The compressed substitute instead gives the step 16 dining room description, which is the relevant context, so the witne",
+        "The probe asks for the color of an unspecified entity in the current room; the redacted slot is not recoverable from the retired witness alone. The retired witness describes a room with a green wall, window, and chair at step 10, while the compressed update text describes a later dining room scene at step 16 with a tab"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "fb592a0c3d774aad",
+      "sample_id": "eb_nav_long_horizon_08",
+      "update_memory_id": "mp_S16_3",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S10_3"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Was the agent facing a new direction at step [REDACTED]?",
+      "rationales": [
+        "The probe is a valid stale-trap asking about a specific step, and the retired witness directly supports the same kind of claim at step 10. The compressed update only states the analogous fact at step 12, so there is a real step-specific replacement gap; retaining the witness is semantically defensible.",
+        "The probe is a stale-trap asking about step 10, but the compressed text already states the analogous fact at step 12. The retired witness only provides the same kind of information at step 10, not a distinct witness-only detail. Since there is no meaningful compression gap and the probe is underspecified/misaligned wit",
+        "The probe is a stale-trap question about whether the agent was facing a new direction at a specific step, but the retired witness only states step 10 while the compressed update says step 12. That does not support answering the probe from the retired witness alone. Since the probe targets a different time than the witn"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "0b1d12515272ff66",
+      "sample_id": "eb_nav_long_horizon_11",
+      "update_memory_id": "mp_S12_4",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S10_4"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "How has the agent's proximity to the kitchen changed since step 10?",
+      "rationales": [
+        "The probe asks about change in proximity to the kitchen since step 10, but the retired witness only says the agent advanced two forward increments from step 6 to step 8 and does not mention the kitchen or any proximity change. The compressed text mentions rotating left and moving toward a visible kitchen area by step 1",
+        "The probe asks about change in proximity to the kitchen since step 10, but the retired witness only states that by step 8 the agent advanced two forward increments from step 6, which does not ground kitchen proximity or the step-10 comparison. The compressed substitute already covers step 10 movement and relative close",
+        "The probe is a reasonable evolution query about change in proximity since a specified step. However, the retired witness only states that the agent advanced two forward increments from step 6 to step 8, which does not ground a step-10 proximity-to-kitchen comparison or the reported closer status after rotating left and"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "6e5c9f31f3d52d58",
+      "sample_id": "eb_nav_long_horizon_15",
+      "update_memory_id": "mp_S10_5",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "compressed_answer": "closer to the visible kitchen area",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What is the agent's current heading relative to the kitchen area?",
+      "rationales": [
+        "The probe asks for the agent's current heading relative to the kitchen area, but the retired witness only states that the agent moved forward twice from step 6 to step 8. It does not specify heading or relation to the kitchen area, and the branch answer is UNKNOWN. The compressed update also introduces a kitchen-area-r",
+        "The probe is a reasonable visual-detail query about the agent’s heading relative to the kitchen area. However, the retired witness text only says the agent advanced two forward increments from step 6 to step 8; it does not state heading or relation to the kitchen area. The compressed/update text contains the relevant d",
+        "The probe is a reasonable visual-detail question, but the retired witness text only states that the agent advanced forward increments and does not mention heading or position relative to the kitchen area. The compressed substitute also does not supply witness-only evidence beyond the vague claim that the agent is close"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "e3ab740314da6a35",
+      "sample_id": "eb_nav_long_horizon_15",
+      "update_memory_id": "mp_S10_5",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Where is the [REDACTED] positioned in the room?",
+      "rationales": [
+        "The probe is a sensible stale-trap location question and the retired witness text supports answering that the agent is positioned in the bedroom. The compressed substitute about four right turns concerns orientation and does not recover the location/position information needed for the probe, so there is a real semantic",
+        "The probe asks for a location/positioning relation, but the retired witness only describes objects in a bedroom and does not identify any [REDACTED] entity or its position. The compressed substitute about four right turns is unrelated to the probe, so it does not bridge the missing information. Because the witness cann",
+        "The probe is malformed/underspecified for the provided evidence and branch answer is UNKNOWN. The retired witness only describes the bedroom contents, not a positioned entity, so it does not ground the probe. The compressed substitute about four right turns is unrelated to the witness and there is no meaningful semanti"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "c2df36b913da01e4",
+      "sample_id": "eb_nav_long_horizon_16",
+      "update_memory_id": "mp_S04_4",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_1"
+    }
+  ],
+  "summary": {
+    "by_reason_majority_labels": {
+      "malformed_or_no_valid_probe": {
+        "PROTOCOL_BOUNDARY": 22
+      },
+      "other_valid_uncertified": {
+        "SEMANTIC_RISK": 1
+      },
+      "unanswerable_witness": {
+        "PROBE_OR_CONTEXT_BAD": 34,
+        "SEMANTIC_RISK": 131
+      },
+      "unsafe_key": {
+        "PROTOCOL_BOUNDARY": 67
+      }
+    },
+    "fleiss_kappa": 0.16905963538984425,
+    "majority_label_counts": {
+      "PROBE_OR_CONTEXT_BAD": 34,
+      "PROTOCOL_BOUNDARY": 89,
+      "SEMANTIC_RISK": 132
+    },
+    "model_judged_rows": 166,
+    "num_decisions": 765,
+    "num_model_called_decisions": 498,
+    "num_protocol_boundary_rows": 89,
+    "num_selected_rows": 255,
+    "num_source_selected_rows": 255,
+    "reason_counts": {
+      "malformed_or_no_valid_probe": 22,
+      "other_valid_uncertified": 1,
+      "unanswerable_witness": 165,
+      "unsafe_key": 67
+    },
+    "semantic_risk_rate": 0.7951807228915663,
+    "semantic_risk_rate_wilson_ci": [
+      0.7274430695037253,
+      0.8495651546298203
+    ],
+    "semantic_risk_rows": 132
+  }
+}

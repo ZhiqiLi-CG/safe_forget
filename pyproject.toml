@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safeforget"
+version = "1.0.0"
+description = "SafeForget: executable certificates for deleting visual witnesses from multimodal agent memory"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "Zhiqi Li" },
+  { name = "Jinjiang You" },
+  { name = "Yihang Chen" },
+  { name = "Bo Zhu" },
+]
+dependencies = []  # the method and every experiment use the standard library only
+
+[project.optional-dependencies]
+fetch = ["huggingface_hub[cli]"]  # scripts/fetch_assets.sh
+serve = ["vllm==0.34.0"]          # scripts/serve_models.sh
+
+[project.urls]
+Repository = "https://github.com/ZhiqiLi-CG/safe_forget"
+
+[project.scripts]
+safeforget = "safeforget.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["safeforget*"]

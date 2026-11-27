@@ -1,0 +1,106 @@
+{
+  "config": {
+    "all_option_variants": true,
+    "bootstrap": {
+      "resamples": 2000,
+      "seed": 13,
+      "unit": "question"
+    },
+    "data_root": "$SF_DATA/MemEye/data/dialog",
+    "disable_thinking": false,
+    "endpoint": "http://127.0.0.1:8002/v1",
+    "include_concat": false,
+    "include_open": false,
+    "include_question_id": [],
+    "include_scene_id": [],
+    "k": 5,
+    "max_questions": -1,
+    "max_tokens": 64,
+    "model": "gemma-4-31b-it",
+    "option_variant": 0,
+    "policies": [
+      "text_only",
+      "caption_only",
+      "caption_augmented",
+      "channel_rrf"
+    ],
+    "progress_interval": 100,
+    "resume": true,
+    "timeout": 120.0
+  },
+  "paired_bootstrap": {
+    "caption_augmented - caption_only accuracy": {
+      "ci_high": 0.05257749326145543,
+      "ci_low": -0.014824797843665768,
+      "delta": 0.018867924528301886,
+      "n": 371.0
+    },
+    "caption_only - text_only accuracy": {
+      "ci_high": 0.0862533692722372,
+      "ci_low": 0.0020215633423180594,
+      "delta": 0.0431266846361186,
+      "n": 371.0
+    },
+    "channel_rrf - caption_augmented accuracy": {
+      "ci_high": 0.0020215633423180594,
+      "ci_low": -0.05122978436657681,
+      "delta": -0.02425876010781671,
+      "n": 371.0
+    },
+    "channel_rrf - caption_only accuracy": {
+      "ci_high": 0.022911051212938006,
+      "ci_low": -0.03504043126684636,
+      "delta": -0.005390835579514825,
+      "n": 371.0
+    },
+    "channel_rrf - text_only accuracy": {
+      "ci_high": 0.07210242587601078,
+      "ci_low": 0.0006738544474393531,
+      "delta": 0.03773584905660377,
+      "n": 371.0
+    }
+  },
+  "policy_metrics": {
+    "caption_augmented": {
+      "accuracy": 0.42048517520215634,
+      "avg_context_chars": 1714.7196765498652,
+      "avg_latency_ms": 60.07179715909124,
+      "clue_recall_at_k": 0.4582873649679266,
+      "n": 1484.0,
+      "n_questions": 371.0,
+      "parse_rate": 1.0
+    },
+    "caption_only": {
+      "accuracy": 0.40161725067385445,
+      "avg_context_chars": 1815.123989218329,
+      "avg_latency_ms": 63.162808175979436,
+      "clue_recall_at_k": 0.48946436406945404,
+      "n": 1484.0,
+      "n_questions": 371.0,
+      "parse_rate": 1.0
+    },
+    "channel_rrf": {
+      "accuracy": 0.39622641509433965,
+      "avg_context_chars": 1767.099730458221,
+      "avg_latency_ms": 61.34346405902722,
+      "clue_recall_at_k": 0.5194284251655906,
+      "n": 1484.0,
+      "n_questions": 371.0,
+      "parse_rate": 1.0
+    },
+    "text_only": {
+      "accuracy": 0.3584905660377358,
+      "avg_context_chars": 1648.7385444743936,
+      "avg_latency_ms": 62.16740382915599,
+      "clue_recall_at_k": 0.3151157567019787,
+      "n": 1484.0,
+      "n_questions": 371.0,
+      "parse_rate": 1.0
+    }
+  },
+  "scene_stats": {
+    "num_questions": 371,
+    "num_rounds": 848,
+    "num_scenes": 8
+  }
+}

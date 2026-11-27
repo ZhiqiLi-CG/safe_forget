@@ -1,0 +1,13 @@
+{
+  "certificate_traces": "<RUN_DIR>/worldmem_certificate/traces.jsonl",
+  "data_root": "$SF_DATA/WorldMemArena_json",
+  "endpoint": "http://127.0.0.1:8012/v1",
+  "limit": 439,
+  "max_tokens": 64,
+  "model": "qwen3-vl-2b-instruct",
+  "prompt_version": "worldmem_raw_image_validation_v1",
+  "sample_manifest": "<RUN_DIR>/manifests/interactive_transition_manifest.json",
+  "seed": 20260731,
+  "selection_mode": "complete_witnesses",
+  "timeout": 120.0
+}

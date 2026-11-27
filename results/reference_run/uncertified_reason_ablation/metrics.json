@@ -1,0 +1,275 @@
+{
+  "ablations": {
+    "malformed_or_no_valid_probe": {
+      "certified_sample_hard_update": {
+        "avg_candidates": 24.514820592823714,
+        "avg_selected_witnesses": 2.1599063962558502,
+        "avg_witnesses": 2.1599063962558502,
+        "hit_at_k": 0.4625585023400936,
+        "mrr": 0.31587363494539783,
+        "n": 1282.0,
+        "ndcg_at_k": 0.23358716022070816,
+        "precision_at_k": 0.11279251170046802,
+        "recall_at_k": 0.2552782111284451
+      },
+      "coverage": {
+        "impacted_hard_update_question_rate": 0.35257410296411856,
+        "num_certified_sample_hard_update_questions": 1282.0,
+        "num_certified_samples": 88.0,
+        "num_certified_witnesses": 439.0,
+        "num_hard_update_questions": 1282.0,
+        "num_impacted_hard_update_questions": 452.0,
+        "num_preserved_witnesses": 193.0,
+        "num_samples": 88.0,
+        "preserved_witness_rate": 0.4396355353075171
+      },
+      "impacted_hard_update": {
+        "avg_candidates": 23.884955752212388,
+        "avg_selected_witnesses": 2.2013274336283186,
+        "avg_witnesses": 2.2013274336283186,
+        "hit_at_k": 0.5331858407079646,
+        "mrr": 0.3547935103244838,
+        "n": 452.0,
+        "ndcg_at_k": 0.24859632228267753,
+        "precision_at_k": 0.12743362831858407,
+        "recall_at_k": 0.2712758112094395
+      },
+      "safe_vs_fail_only_full_hard_delta": {
+        "ci_high": 0.007670306812272491,
+        "ci_low": 0.0013650546021840874,
+        "delta": 0.004355174206968278,
+        "n": 1282.0
+      },
+      "safe_vs_fail_only_impacted_delta": {
+        "ci_high": 0.022861356932153392,
+        "ci_low": 0.006268436578171091,
+        "delta": 0.014011799410029498,
+        "n": 452.0
+      },
+      "safe_vs_state_full_hard_delta": {
+        "ci_high": 0.05808632345293812,
+        "ci_low": 0.03692147685907436,
+        "delta": 0.047438897555902235,
+        "n": 1282.0
+      },
+      "safe_vs_state_impacted_delta": {
+        "ci_high": 0.18023783185840705,
+        "ci_low": 0.12975571533923305,
+        "delta": 0.1551991150442478,
+        "n": 452.0
+      }
+    },
+    "other_valid_uncertified": {
+      "certified_sample_hard_update": {
+        "avg_candidates": 24.305772230889236,
+        "avg_selected_witnesses": 1.9508580343213728,
+        "avg_witnesses": 1.9508580343213728,
+        "hit_at_k": 0.45553822152886114,
+        "mrr": 0.30989339573582947,
+        "n": 1282.0,
+        "ndcg_at_k": 0.22929201373045927,
+        "precision_at_k": 0.11123244929797191,
+        "recall_at_k": 0.2509230369214769
+      },
+      "coverage": {
+        "impacted_hard_update_question_rate": 0.35257410296411856,
+        "num_certified_sample_hard_update_questions": 1282.0,
+        "num_certified_samples": 88.0,
+        "num_certified_witnesses": 439.0,
+        "num_hard_update_questions": 1282.0,
+        "num_impacted_hard_update_questions": 452.0,
+        "num_preserved_witnesses": 175.0,
+        "num_samples": 88.0,
+        "preserved_witness_rate": 0.39863325740318906
+      },
+      "impacted_hard_update": {
+        "avg_candidates": 23.67699115044248,
+        "avg_selected_witnesses": 1.9933628318584071,
+        "avg_witnesses": 1.9933628318584071,
+        "hit_at_k": 0.5110619469026548,
+        "mrr": 0.33635693215339235,
+        "n": 452.0,
+        "ndcg_at_k": 0.23489703703480838,
+        "precision_at_k": 0.12212389380530975,
+        "recall_at_k": 0.25726401179941005
+      },
+      "safe_vs_fail_only_full_hard_delta": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "delta": 0.0,
+        "n": 1282.0
+      },
+      "safe_vs_fail_only_impacted_delta": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "delta": 0.0,
+        "n": 452.0
+      },
+      "safe_vs_state_full_hard_delta": {
+        "ci_high": 0.053380460218408726,
+        "ci_low": 0.03287799011960479,
+        "delta": 0.043083723348933955,
+        "n": 1282.0
+      },
+      "safe_vs_state_impacted_delta": {
+        "ci_high": 0.1657817109144543,
+        "ci_low": 0.11662794985250738,
+        "delta": 0.1411873156342183,
+        "n": 452.0
+      }
+    },
+    "unanswerable_witness": {
+      "certified_sample_hard_update": {
+        "avg_candidates": 25.45163806552262,
+        "avg_selected_witnesses": 3.0967238689547583,
+        "avg_witnesses": 3.0967238689547583,
+        "hit_at_k": 0.4875195007800312,
+        "mrr": 0.3346073842953718,
+        "n": 1282.0,
+        "ndcg_at_k": 0.24846093806111133,
+        "precision_at_k": 0.11918876755070204,
+        "recall_at_k": 0.2720098803952158
+      },
+      "coverage": {
+        "impacted_hard_update_question_rate": 0.35257410296411856,
+        "num_certified_sample_hard_update_questions": 1282.0,
+        "num_certified_samples": 88.0,
+        "num_certified_witnesses": 439.0,
+        "num_hard_update_questions": 1282.0,
+        "num_impacted_hard_update_questions": 452.0,
+        "num_preserved_witnesses": 276.0,
+        "num_samples": 88.0,
+        "preserved_witness_rate": 0.6287015945330297
+      },
+      "impacted_hard_update": {
+        "avg_candidates": 24.8429203539823,
+        "avg_selected_witnesses": 3.15929203539823,
+        "avg_witnesses": 3.15929203539823,
+        "hit_at_k": 0.6150442477876106,
+        "mrr": 0.41401179941002947,
+        "n": 452.0,
+        "ndcg_at_k": 0.2958388136758352,
+        "precision_at_k": 0.14911504424778763,
+        "recall_at_k": 0.325
+      },
+      "safe_vs_fail_only_full_hard_delta": {
+        "ci_high": 0.028341783671346845,
+        "ci_low": 0.013845553822152886,
+        "delta": 0.02108684347373895,
+        "n": 1282.0
+      },
+      "safe_vs_fail_only_impacted_delta": {
+        "ci_high": 0.08746497050147489,
+        "ci_low": 0.04966814159292035,
+        "delta": 0.06773598820058997,
+        "n": 452.0
+      },
+      "safe_vs_state_full_hard_delta": {
+        "ci_high": 0.07628900156006237,
+        "ci_low": 0.05184509880395216,
+        "delta": 0.0641705668226729,
+        "n": 1282.0
+      },
+      "safe_vs_state_impacted_delta": {
+        "ci_high": 0.23702157079646016,
+        "ci_low": 0.18053005162241886,
+        "delta": 0.20892330383480825,
+        "n": 452.0
+      }
+    },
+    "unsafe_key": {
+      "certified_sample_hard_update": {
+        "avg_candidates": 24.645865834633387,
+        "avg_selected_witnesses": 2.290951638065523,
+        "avg_witnesses": 2.290951638065523,
+        "hit_at_k": 0.46801872074882994,
+        "mrr": 0.3191367654706188,
+        "n": 1282.0,
+        "ndcg_at_k": 0.23616118859296972,
+        "precision_at_k": 0.11419656786271451,
+        "recall_at_k": 0.25833333333333336
+      },
+      "coverage": {
+        "impacted_hard_update_question_rate": 0.35257410296411856,
+        "num_certified_sample_hard_update_questions": 1282.0,
+        "num_certified_samples": 88.0,
+        "num_certified_witnesses": 439.0,
+        "num_hard_update_questions": 1282.0,
+        "num_impacted_hard_update_questions": 452.0,
+        "num_preserved_witnesses": 204.0,
+        "num_samples": 88.0,
+        "preserved_witness_rate": 0.4646924829157175
+      },
+      "impacted_hard_update": {
+        "avg_candidates": 23.995575221238937,
+        "avg_selected_witnesses": 2.311946902654867,
+        "avg_witnesses": 2.311946902654867,
+        "hit_at_k": 0.5486725663716814,
+        "mrr": 0.3658185840707964,
+        "n": 452.0,
+        "ndcg_at_k": 0.2570905448220125,
+        "precision_at_k": 0.13185840707964602,
+        "recall_at_k": 0.28067846607669616
+      },
+      "safe_vs_fail_only_full_hard_delta": {
+        "ci_high": 0.011180447217888715,
+        "ci_low": 0.0038351534061362453,
+        "delta": 0.0074102964118564745,
+        "n": 1282.0
+      },
+      "safe_vs_fail_only_impacted_delta": {
+        "ci_high": 0.03392330383480826,
+        "ci_low": 0.013827433628318585,
+        "delta": 0.023414454277286136,
+        "n": 452.0
+      },
+      "safe_vs_state_full_hard_delta": {
+        "ci_high": 0.06097373894955796,
+        "ci_low": 0.03991094643785752,
+        "delta": 0.05049401976079043,
+        "n": 1282.0
+      },
+      "safe_vs_state_impacted_delta": {
+        "ci_high": 0.19022953539823007,
+        "ci_low": 0.13959900442477874,
+        "delta": 0.16460176991150444,
+        "n": 452.0
+      }
+    }
+  },
+  "config": {
+    "bootstrap": {
+      "resamples": 5000,
+      "seed": 13,
+      "unit": "question"
+    },
+    "certificate_traces": "<RUN_DIR>/worldmem_certificate/traces.jsonl",
+    "data_root": "$SF_DATA/WorldMemArena_json",
+    "include_dataset": [],
+    "include_domain": [],
+    "include_family": [],
+    "k": 5,
+    "num_samples": 88,
+    "probe_key_budget": 0,
+    "random_seeds": [
+      20260730
+    ],
+    "resamples": 5000,
+    "sample_manifest": "<RUN_DIR>/manifests/interactive_transition_manifest.json",
+    "small_only": false
+  },
+  "reason_inventory": {
+    "rows": {
+      "malformed_or_no_valid_probe": 59,
+      "other_valid_uncertified": 3,
+      "unanswerable_witness": 458,
+      "unsafe_key": 169
+    },
+    "uncertified_only_witnesses": {
+      "mixed_uncertified_reasons": 23,
+      "other_valid_uncertified": 1,
+      "unanswerable_witness": 98,
+      "unsafe_key": 7
+    }
+  }
+}

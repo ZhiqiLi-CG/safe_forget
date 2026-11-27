@@ -1,0 +1,36 @@
+{
+  "family_metrics": {
+    "answer_swap": {
+      "n": 3,
+      "pass_count": 3,
+      "pass_rate": 1.0
+    },
+    "contradiction_injection": {
+      "n": 3,
+      "pass_count": 3,
+      "pass_rate": 1.0
+    },
+    "identical_answer": {
+      "n": 3,
+      "pass_count": 3,
+      "pass_rate": 1.0
+    },
+    "leakage_injection": {
+      "n": 3,
+      "pass_count": 3,
+      "pass_rate": 1.0
+    },
+    "unanswerable_probe": {
+      "n": 3,
+      "pass_count": 3,
+      "pass_rate": 1.0
+    },
+    "witness_removal": {
+      "n": 3,
+      "pass_count": 3,
+      "pass_rate": 1.0
+    }
+  },
+  "no_leak_gate_passed": true,
+  "num_cases": 18
+}

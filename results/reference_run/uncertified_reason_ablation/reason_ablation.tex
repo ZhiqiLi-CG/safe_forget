@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+UNCERTIFIED reason kept & Rows & Recall@5 & Active witnesses & $\Delta$ vs. FAIL-retain & 95\% CI \\
+\midrule
+unanswerable witness & 458 & 0.3250 & 3.16 & +0.0677 & [+0.0497, +0.0875] \\
+unsafe route metadata & 169 & 0.2807 & 2.31 & +0.0234 & [+0.0138, +0.0339] \\
+malformed/no-valid probe & 59 & 0.2713 & 2.20 & +0.0140 & [+0.0063, +0.0229] \\
+other valid uncertain & 3 & 0.2573 & 1.99 & +0.0000 & [+0.0000, +0.0000] \\
+\bottomrule
+\end{tabular}%
+}
+\caption{UNCERTIFIED reason ablation on impacted WorldMem hard-update questions. Each row keeps FAIL witnesses and only the listed UNCERTIFIED reason; other UNCERTIFIED probe rows are demoted to PASS before rebuilding the certificate index.}
+\label{tab:uncertified-reason-ablation}
+\end{table}

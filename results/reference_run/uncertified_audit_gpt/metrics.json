@@ -1,0 +1,2027 @@
+{
+  "config": {
+    "audit_dirs": [
+      "<RUN_DIR>/uncertified_audit_gpt4o",
+      "<RUN_DIR>/uncertified_audit_gpt54mini"
+    ],
+    "bootstrap": {
+      "resamples": 5000,
+      "seed": 17,
+      "unit": "question"
+    },
+    "calibration_metrics": "<RUN_DIR>/uncertified_audit_calibration/metrics.json",
+    "certificate_traces": "<RUN_DIR>/worldmem_certificate/traces.jsonl",
+    "data_root": "$SF_DATA/WorldMemArena_json",
+    "k": 5,
+    "label_noise_rates": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "label_noise_seeds": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "random_seeds": [
+      20260730
+    ],
+    "required_models": [
+      "gpt-4o-2024-11-20",
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "resamples": 5000,
+    "sample_manifest": "<RUN_DIR>/manifests/interactive_transition_manifest.json"
+  },
+  "gpt_family_labels": [
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "00b65ce7c0354328"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "012966210d5dc5eb"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "0488c03310c42596"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "059832a03c64bdf5"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "07a9cd9daff588ae"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "096e232dc4431eec"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "0b1d12515272ff66"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "0b43a7a9b8095500"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "0b59e5e74b63e3ed"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "0b8b6db0d4b19a4c"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "0ce90d8d68acaae5"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "0cea9ecedb4573d4"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "0dfb66b80cda5b70"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "0ed347a978e5353e"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "0ee16c7903ae4266"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "0f23d6170f6e9e90"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "1190841d3ddadaca"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "12377e94559c29ec"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "149dc4286a212983"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "14ff0f6c46f6b3ee"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "1580869cd1a77d1e"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "158c7a591ebc75c0"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "1594500b509fd694"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "193d0ef9323b4b92"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "1af6fa74321fdc56"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "1b46bd6b2df6a936"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "1bf2ab6d4406ac6c"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "1d1e8cb247d3c2ab"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "1e2a1e8f55e4c345"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "255a088be284d640"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "2592579c4a71f8b9"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "25bb2a2b5e0ae4d4"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "27ae830ca3f0d5b7"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "27c09cf79994ed42"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "290b2099b285407b"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "2a225e0c921f5f6f"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "2a5137c01d560607"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "2be803b452efb715"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "2e1944a8526db7a8"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "2e249abf224c5665"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "2f0735ba8d9b9dc6"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "3108c74daaad1a28"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "33139cfd2f3e7577"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "332300c555f2f1dd"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "347a2842c3bbe5b4"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "35453a95eff9d5fa"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "35581ec519dfbf48"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "35ad01ed9aa46a7b"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "377e47ab79c804f8"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "3879d2273f488581"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "38eb80c5eddfb0b7"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "3b7826241367cd3c"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "3d3de906d389064c"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "3e3dfb7daec62a33"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "3f89353d07fe904f"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "40579b7f63d3ec5f"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "405a7a47471c1a71"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "410ba81e902e63aa"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "4137af2ab95c1546"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "4150f30b5ac8d171"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "433d317ddf7f9062"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "44c4ca405550b6cd"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "4524726f2493441a"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "45b4f1156c89c50d"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "46f7897370352f80"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "4774da7faaa44b45"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "49f0dad1eba623fd"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "4b8247f68e41a586"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "4c8a729cc61d8c90"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "4e8a533d9484cf6c"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "4efc4de39f6f0ac8"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "5167ea5394cc6ed9"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "5213841bd670fce8"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "53cf85c4900f3aa0"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "54233383b0946385"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "54e248570b660567"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "558636c310bcd453"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "560dbb8bd896d812"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "563f91d9a4b0a8b9"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "59dd12dfe2c69509"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "59ef5fddde9e2550"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "5cd8a696fd556a26"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "5fad0bd0b104847f"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "607b95e07cab9f42"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "6267d2c2732e0e51"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "636ce2ea6dc041c6"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "64a624e54160b633"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "652415184c65bad2"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "652b25bfdd288ca0"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "667ef4a9dea93c92"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "6730c9c88ddcc4c6"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "679acdcb07aed6d8"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "68053f4c0f0df26e"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "689ad8797bf2070c"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "68dfd215a7752686"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "695d2faf7fb7e7a4"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "698f507a43da3ec6"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "6a1438cd6940e70a"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "6b79e7afe55dd765"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "6cab0cb322d9618d"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "6db343e0bc1f9987"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "6e5c9f31f3d52d58"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "6e7351e5d7d967d0"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "716d457274e792c6"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "72423fc3b2059b5b"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "72d8f86963df4314"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "73d453a325ff4868"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "747d5290bba9cf0f"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "751da7b7da47ee56"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "764ab37f4ccfb8a8"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "76ad4d7e8173545b"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "77776167a64a4a78"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "7813e9dba1dcb9cc"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "7863fea668bc0261"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "7a5ca94a712682d1"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "7ab726154a57face"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "7bd288cd89dd0dbd"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "7d0a2e20444cadf1"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "7d82d696008b5b3d"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "7e696c8b84fd9b04"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "7ea8c811c4ac435f"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "8066808d1fdddada"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "80b1b25d87480612"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "80d5a1d38e9ee0ff"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "81b98e5fe4e6fa38"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "83865e2643267736"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "85e13499fbbfcdd8"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "870283e7ebd61b95"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "897b623a617dcd66"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "89d17392970edd99"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "8a0501d5a752e35a"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "8acb7ec84cc2513a"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "8acfa9dc08ced3a0"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "8bd8792a02a44e02"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "8c9a129bcc3c471b"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "8d49abb266fe5119"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "8e16712f8f17ac34"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "8f34ebc0c72039ab"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "8f52cd39033ddf58"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "918229f83f8d1a7e"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "9216a135f90d71cb"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "92856f9e14100b32"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "92dd442bdb4477a2"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "9301dc5ddc010e8b"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "9435b808a724fd6a"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "948a0afb7ee0b4c1"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "963fa7c4d55152e1"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "96613ac55be41acb"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "96ab28382fefee94"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "96c83496e222acfe"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "984ff52e39e368f9"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "9880a3d4713cecb0"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "98b9fa1cf4dd7d4a"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "9a6473532a67cb74"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "9b88ff6b74dcab7d"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "9c039ec2388463c1"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "9de24d65f99d5751"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "9e9a256d7f1e8373"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "a297d83394fedc32"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "a3e86a9f9cbe3147"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "a4d812a95574cc9a"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "a4decd7737145c3e"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "a62c6801befd7d00"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "a70dac8ff8f921c3"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "a7551987938e759a"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "a8338c68983a20f9"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "a8ab5f0a37fbc351"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "a95614ad0e0305b7"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "a987e34429235c67"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "a9ded54c6f1e04e0"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "ab58c7aa45297117"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "abe1bdcab68766cb"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "aefa8ab82b84b6be"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "b142d0c8c12bc0bb"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "b17ff56019d70a26"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "b20a3e2a4ed3fb13"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "b28ef92340c09019"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "b2a351feea575e9b"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "b40b09b4442f678d"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "b523ccf729a97af5"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "b63eca3c05235f31"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "b6a52b8e9cf0c59c"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "b6c336d292a671ae"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "b8d136ac739f6430"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "b91d9d7f91785882"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "b961a3243639da8a"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "b96d93279400a4f1"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "ba9eb47765dff6b1"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "bc48ff16f3c458b5"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "bd3123cb6af94386"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "bd5b6aeb28f1ff7b"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "bd75ab29a0d91cf7"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "be53a9724c5a9d66"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "c019183b3d2252d7"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "c065e14601939597"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "c197780b8b9e28e3"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "c21ae4b1b4d2818f"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "c2df36b913da01e4"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "c37f041bfae6dfcb"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "c3c5bb6059620947"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "c683f21903ccc534"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "c6c38c2f0dfc69c8"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "c85011a39a8fe137"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "c854c46a6c317d61"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "c86b398ae4b50120"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "c92f6e182ff57793"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "caaf546bdb408a4a"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "cd605c35778e406e"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "ce6783b5c8e80549"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "cf294c41e6a05663"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "d0a0aa68de645aba"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "d15d1f8067a5219b"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "d17ff9372f2b29c8"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "d18974e14600fe61"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "d1a986335a731d32"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "d4360ac74788659d"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "d4602b248916a100"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "d4c2014b95aba65c"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "d6fff28bbf712bb2"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "d8ab7cccfc70e789"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "d8fc2d44f79a96f0"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "dc703b2a7f2e1664"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "dcfa817e023a297a"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "dd0a4bc156fa38b2"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "dd389fb53bbe0c28"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "de289b0889f68fa4"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "dee5873fdef2a0b9"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "df36272700b268dd"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "e04ab3f968a0ad49"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "e132b0da4ba7efc1"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "e1d3bd7d32a59421"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "e31b18a2effa818b"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "e3664286fe931530"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "e3ab740314da6a35"
+    },
+    {
+      "gpt_family_label": "PROBE_OR_CONTEXT_BAD",
+      "row_id": "e89b0e2c38fdda1b"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "ecb8264683889ffa"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "eec3e05538c1063a"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "ef4d79b022676ac3"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "f23958d9d489c3ac"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "f2900812f9bb6464"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "f2c511f8112d3d72"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "f391f430f87be4bb"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "f3a27292c6a5d00d"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "f3be14c8a055ae72"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "f513925cef5ae327"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "f548e1539b590f83"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "f63cbca177e7a2ec"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "f8d3218a3e2e903e"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "fa4a81a640251c31"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "fb10eaa57d1aca86"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "fb592a0c3d774aad"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "fc2f0e3f7386bdb8"
+    },
+    {
+      "gpt_family_label": "UNRESOLVED",
+      "row_id": "fcba968ea9a6ca4b"
+    },
+    {
+      "gpt_family_label": "PROTOCOL_BOUNDARY",
+      "row_id": "febc7377a84f5c5c"
+    },
+    {
+      "gpt_family_label": "SEMANTIC_RISK",
+      "row_id": "ffb4e2b3708ab1e6"
+    }
+  ],
+  "label_noise_sensitivity": [
+    {
+      "avg_witnesses_mean": 2.715486725663717,
+      "noise_rate": 0.1,
+      "num_seed_runs": 5,
+      "recall_at_k_max": 0.3050147492625369,
+      "recall_at_k_mean": 0.3038348082595871,
+      "recall_at_k_min": 0.3022492625368732,
+      "safe_vs_fail_only_delta_max": 0.047750737463126844,
+      "safe_vs_fail_only_delta_mean": 0.04657079646017699,
+      "safe_vs_fail_only_delta_min": 0.04498525073746313,
+      "seed_runs": [
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 236.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5375854214123007
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.730088495575221,
+            "n": 452.0,
+            "recall_at_k": 0.304830383480826
+          },
+          "name": "semantic_only_label_noise_0.10_seed_17",
+          "noise_rate": 0.1,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 264,
+          "retained_uncertified_rows": 264,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 425,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.06342182890855458,
+            "ci_low": 0.03263274336283186,
+            "delta": 0.04756637168141593,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.21604258849557517,
+            "ci_low": 0.1616878687315634,
+            "delta": 0.18875368731563422,
+            "n": 452.0
+          },
+          "seed": 17,
+          "semantic_rows_after_noise": 98,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 11
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 236.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5375854214123007
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.7190265486725664,
+            "n": 452.0,
+            "recall_at_k": 0.3022492625368732
+          },
+          "name": "semantic_only_label_noise_0.10_seed_18",
+          "noise_rate": 0.1,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 263,
+          "retained_uncertified_rows": 263,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 426,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.06010324483775811,
+            "ci_low": 0.0306047197640118,
+            "delta": 0.04498525073746313,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.21349649705014748,
+            "ci_low": 0.15917772861356932,
+            "delta": 0.18617256637168142,
+            "n": 452.0
+          },
+          "seed": 18,
+          "semantic_rows_after_noise": 98,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 11
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 233.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.530751708428246
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.685840707964602,
+            "n": 452.0,
+            "recall_at_k": 0.302617994100295
+          },
+          "name": "semantic_only_label_noise_0.10_seed_19",
+          "noise_rate": 0.1,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 265,
+          "retained_uncertified_rows": 265,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 424,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.061025073746312684,
+            "ci_low": 0.0306047197640118,
+            "delta": 0.04535398230088496,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2137555309734513,
+            "ci_low": 0.15951143067846607,
+            "delta": 0.18654129793510324,
+            "n": 452.0
+          },
+          "seed": 19,
+          "semantic_rows_after_noise": 98,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 11
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 236.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5375854214123007
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.7212389380530975,
+            "n": 452.0,
+            "recall_at_k": 0.30446165191740415
+          },
+          "name": "semantic_only_label_noise_0.10_seed_20",
+          "noise_rate": 0.1,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 268,
+          "retained_uncertified_rows": 268,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 421,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.06305770648967544,
+            "ci_low": 0.032264011799410026,
+            "delta": 0.0471976401179941,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.21530328171091445,
+            "ci_low": 0.16124262536873157,
+            "delta": 0.1883849557522124,
+            "n": 452.0
+          },
+          "seed": 20,
+          "semantic_rows_after_noise": 98,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 11
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 236.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5375854214123007
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.7212389380530975,
+            "n": 452.0,
+            "recall_at_k": 0.3050147492625369
+          },
+          "name": "semantic_only_label_noise_0.10_seed_21",
+          "noise_rate": 0.1,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 267,
+          "retained_uncertified_rows": 267,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 422,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.0625,
+            "ci_low": 0.034107669616519176,
+            "delta": 0.047750737463126844,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2160407448377581,
+            "ci_low": 0.16257282448377583,
+            "delta": 0.18893805309734513,
+            "n": 452.0
+          },
+          "seed": 21,
+          "semantic_rows_after_noise": 98,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 11
+        }
+      ],
+      "seeds": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "semantic_rows_demoted_mean": 11.0
+    },
+    {
+      "avg_witnesses_mean": 2.6163716814159295,
+      "noise_rate": 0.2,
+      "num_seed_runs": 5,
+      "recall_at_k_max": 0.30058997050147496,
+      "recall_at_k_mean": 0.29646017699115046,
+      "recall_at_k_min": 0.2924778761061947,
+      "safe_vs_fail_only_delta_max": 0.0433259587020649,
+      "safe_vs_fail_only_delta_mean": 0.03919616519174041,
+      "safe_vs_fail_only_delta_min": 0.03521386430678466,
+      "seed_runs": [
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 227.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5170842824601367
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.6128318584070795,
+            "n": 452.0,
+            "recall_at_k": 0.29856194690265486
+          },
+          "name": "semantic_only_label_noise_0.20_seed_17",
+          "noise_rate": 0.2,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 234,
+          "retained_uncertified_rows": 234,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 455,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.05530973451327434,
+            "ci_low": 0.028392330383480827,
+            "delta": 0.04129793510324484,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2088126843657817,
+            "ci_low": 0.15634033923303836,
+            "delta": 0.18248525073746313,
+            "n": 452.0
+          },
+          "seed": 17,
+          "semantic_rows_after_noise": 87,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 22
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 228.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5193621867881549
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.6172566371681416,
+            "n": 452.0,
+            "recall_at_k": 0.2924778761061947
+          },
+          "name": "semantic_only_label_noise_0.20_seed_18",
+          "noise_rate": 0.2,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 235,
+          "retained_uncertified_rows": 235,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 454,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.048672566371681415,
+            "ci_low": 0.023045722713864306,
+            "delta": 0.03521386430678466,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2030982669616519,
+            "ci_low": 0.15029314159292034,
+            "delta": 0.17640117994100296,
+            "n": 452.0
+          },
+          "seed": 18,
+          "semantic_rows_after_noise": 87,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 22
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 227.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5170842824601367
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.606194690265487,
+            "n": 452.0,
+            "recall_at_k": 0.2946902654867256
+          },
+          "name": "semantic_only_label_noise_0.20_seed_19",
+          "noise_rate": 0.2,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 234,
+          "retained_uncertified_rows": 234,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 455,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.05143805309734513,
+            "ci_low": 0.024336283185840708,
+            "delta": 0.037426253687315635,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2048313053097345,
+            "ci_low": 0.1519524336283186,
+            "delta": 0.1786135693215339,
+            "n": 452.0
+          },
+          "seed": 19,
+          "semantic_rows_after_noise": 87,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 22
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 229.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5216400911161732
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.6327433628318584,
+            "n": 452.0,
+            "recall_at_k": 0.29598082595870207
+          },
+          "name": "semantic_only_label_noise_0.20_seed_20",
+          "noise_rate": 0.2,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 236,
+          "retained_uncertified_rows": 236,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 453,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.051991150442477874,
+            "ci_low": 0.02562684365781711,
+            "delta": 0.03871681415929203,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2056443584070796,
+            "ci_low": 0.15328171091445428,
+            "delta": 0.17990412979351034,
+            "n": 452.0
+          },
+          "seed": 20,
+          "semantic_rows_after_noise": 87,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 22
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 226.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5148063781321185
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.6128318584070795,
+            "n": 452.0,
+            "recall_at_k": 0.30058997050147496
+          },
+          "name": "semantic_only_label_noise_0.20_seed_21",
+          "noise_rate": 0.2,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 233,
+          "retained_uncertified_rows": 233,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 456,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.05825958702064897,
+            "ci_low": 0.030051622418879056,
+            "delta": 0.0433259587020649,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.21143160029498523,
+            "ci_low": 0.1580742994100295,
+            "delta": 0.18451327433628317,
+            "n": 452.0
+          },
+          "seed": 21,
+          "semantic_rows_after_noise": 87,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 22
+        }
+      ],
+      "seeds": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "semantic_rows_demoted_mean": 22.0
+    },
+    {
+      "avg_witnesses_mean": 2.5442477876106198,
+      "noise_rate": 0.3,
+      "num_seed_runs": 5,
+      "recall_at_k_max": 0.29727138643067846,
+      "recall_at_k_mean": 0.29170353982300884,
+      "recall_at_k_min": 0.2849188790560472,
+      "safe_vs_fail_only_delta_max": 0.04000737463126844,
+      "safe_vs_fail_only_delta_mean": 0.03443952802359882,
+      "safe_vs_fail_only_delta_min": 0.02765486725663717,
+      "seed_runs": [
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 222.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5056947608200456
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.5508849557522124,
+            "n": 452.0,
+            "recall_at_k": 0.2924778761061947
+          },
+          "name": "semantic_only_label_noise_0.30_seed_17",
+          "noise_rate": 0.3,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 205,
+          "retained_uncertified_rows": 205,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 484,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.04793510324483776,
+            "ci_low": 0.023783185840707963,
+            "delta": 0.03521386430678466,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2028023598820059,
+            "ci_low": 0.15062592182890855,
+            "delta": 0.17640117994100296,
+            "n": 452.0
+          },
+          "seed": 17,
+          "semantic_rows_after_noise": 76,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 33
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 222.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5056947608200456
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.5331858407079646,
+            "n": 452.0,
+            "recall_at_k": 0.2849188790560472
+          },
+          "name": "semantic_only_label_noise_0.30_seed_18",
+          "noise_rate": 0.3,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 204,
+          "retained_uncertified_rows": 204,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 485,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.04000737463126844,
+            "ci_low": 0.016777286135693216,
+            "delta": 0.02765486725663717,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.19572363569321533,
+            "ci_low": 0.1426991150442478,
+            "delta": 0.16884218289085545,
+            "n": 452.0
+          },
+          "seed": 18,
+          "semantic_rows_after_noise": 76,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 33
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 220.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.5011389521640092
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.5464601769911503,
+            "n": 452.0,
+            "recall_at_k": 0.2946902654867256
+          },
+          "name": "semantic_only_label_noise_0.30_seed_19",
+          "noise_rate": 0.3,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 201,
+          "retained_uncertified_rows": 201,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 488,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.05143805309734513,
+            "ci_low": 0.024336283185840708,
+            "delta": 0.037426253687315635,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2048313053097345,
+            "ci_low": 0.1519524336283186,
+            "delta": 0.1786135693215339,
+            "n": 452.0
+          },
+          "seed": 19,
+          "semantic_rows_after_noise": 76,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 33
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 224.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.510250569476082
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.5730088495575223,
+            "n": 452.0,
+            "recall_at_k": 0.2891592920353982
+          },
+          "name": "semantic_only_label_noise_0.30_seed_20",
+          "noise_rate": 0.3,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 210,
+          "retained_uncertified_rows": 210,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 479,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.04406342182890855,
+            "ci_low": 0.020095870206489674,
+            "delta": 0.0318952802359882,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.1990422197640118,
+            "ci_low": 0.14712112831858407,
+            "delta": 0.1730825958702065,
+            "n": 452.0
+          },
+          "seed": 20,
+          "semantic_rows_after_noise": 76,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 33
+        },
+        {
+          "coverage": {
+            "impacted_hard_update_question_rate": 0.35257410296411856,
+            "num_certified_sample_hard_update_questions": 1282.0,
+            "num_certified_samples": 88.0,
+            "num_certified_witnesses": 439.0,
+            "num_hard_update_questions": 1282.0,
+            "num_impacted_hard_update_questions": 452.0,
+            "num_preserved_witnesses": 218.0,
+            "num_samples": 88.0,
+            "preserved_witness_rate": 0.49658314350797267
+          },
+          "impacted_hard_update": {
+            "avg_witnesses": 2.517699115044248,
+            "n": 452.0,
+            "recall_at_k": 0.29727138643067846
+          },
+          "name": "semantic_only_label_noise_0.30_seed_21",
+          "noise_rate": 0.3,
+          "retain_labels": [
+            "SEMANTIC_RISK"
+          ],
+          "retained_semantic_uncertified_rows": 201,
+          "retained_uncertified_rows": 201,
+          "retained_unresolved_uncertified_rows": 0,
+          "rewritten_uncertified_rows": 488,
+          "safe_vs_fail_only_impacted_delta": {
+            "ci_high": 0.053650442477876106,
+            "ci_low": 0.02765486725663717,
+            "delta": 0.04000737463126844,
+            "n": 452.0
+          },
+          "safe_vs_state_impacted_delta": {
+            "ci_high": 0.2079295722713864,
+            "ci_low": 0.15475571533923305,
+            "delta": 0.18119469026548674,
+            "n": 452.0
+          },
+          "seed": 21,
+          "semantic_rows_after_noise": 76,
+          "semantic_rows_before_noise": 109,
+          "semantic_rows_demoted": 33
+        }
+      ],
+      "seeds": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "semantic_rows_demoted_mean": 33.0
+    }
+  ],
+  "policies": {
+    "semantic_only": {
+      "coverage": {
+        "impacted_hard_update_question_rate": 0.35257410296411856,
+        "num_certified_sample_hard_update_questions": 1282.0,
+        "num_certified_samples": 88.0,
+        "num_certified_witnesses": 439.0,
+        "num_hard_update_questions": 1282.0,
+        "num_impacted_hard_update_questions": 452.0,
+        "num_preserved_witnesses": 241.0,
+        "num_samples": 88.0,
+        "preserved_witness_rate": 0.5489749430523918
+      },
+      "impacted_hard_update": {
+        "avg_witnesses": 2.774336283185841,
+        "n": 452.0,
+        "recall_at_k": 0.309070796460177
+      },
+      "name": "semantic_only",
+      "retain_labels": [
+        "SEMANTIC_RISK"
+      ],
+      "retained_semantic_uncertified_rows": 295,
+      "retained_uncertified_rows": 295,
+      "retained_unresolved_uncertified_rows": 0,
+      "rewritten_uncertified_rows": 394,
+      "safe_vs_fail_only_impacted_delta": {
+        "ci_high": 0.06766685103244831,
+        "ci_low": 0.03668879056047197,
+        "delta": 0.051806784660766964,
+        "n": 452.0
+      },
+      "safe_vs_state_impacted_delta": {
+        "ci_high": 0.22039177728613568,
+        "ci_low": 0.16589140855457227,
+        "delta": 0.19299410029498526,
+        "n": 452.0
+      }
+    },
+    "semantic_plus_unresolved": {
+      "coverage": {
+        "impacted_hard_update_question_rate": 0.35257410296411856,
+        "num_certified_sample_hard_update_questions": 1282.0,
+        "num_certified_samples": 88.0,
+        "num_certified_witnesses": 439.0,
+        "num_hard_update_questions": 1282.0,
+        "num_impacted_hard_update_questions": 452.0,
+        "num_preserved_witnesses": 270.0,
+        "num_samples": 88.0,
+        "preserved_witness_rate": 0.6150341685649203
+      },
+      "impacted_hard_update": {
+        "avg_witnesses": 3.101769911504425,
+        "n": 452.0,
+        "recall_at_k": 0.3183628318584071
+      },
+      "name": "semantic_plus_unresolved",
+      "retain_labels": [
+        "SEMANTIC_RISK",
+        "UNRESOLVED"
+      ],
+      "retained_semantic_uncertified_rows": 295,
+      "retained_uncertified_rows": 428,
+      "retained_unresolved_uncertified_rows": 133,
+      "rewritten_uncertified_rows": 261,
+      "safe_vs_fail_only_impacted_delta": {
+        "ci_high": 0.07905604719764012,
+        "ci_low": 0.04358407079646018,
+        "delta": 0.06109882005899705,
+        "n": 452.0
+      },
+      "safe_vs_state_impacted_delta": {
+        "ci_high": 0.22986817846607668,
+        "ci_low": 0.17393067846607668,
+        "delta": 0.20228613569321532,
+        "n": 452.0
+      }
+    }
+  },
+  "sources": {
+    "gpt-4o-2024-11-20": "<RUN_DIR>/uncertified_audit_gpt4o",
+    "gpt-5.4-mini-2026-03-17": "<RUN_DIR>/uncertified_audit_gpt54mini"
+  },
+  "summary": {
+    "agreement_rate": 0.8196078431372549,
+    "agreement_rows": 209,
+    "high_confidence_model_judged_rows": 120,
+    "high_confidence_probe_or_context_bad_rows": 11,
+    "high_confidence_semantic_rate": 0.9083333333333333,
+    "high_confidence_semantic_rate_wilson_ci": [
+      0.843290092093749,
+      0.9480433532105752
+    ],
+    "high_confidence_semantic_rows": 109,
+    "label_counts": {
+      "PROBE_OR_CONTEXT_BAD": 11,
+      "PROTOCOL_BOUNDARY": 89,
+      "SEMANTIC_RISK": 109,
+      "UNRESOLVED": 46
+    },
+    "mean_all_label_cohen_kappa": 0.6967189802725134,
+    "mean_model_judged_cohen_kappa": 0.1595925297113752,
+    "model_label_counts": {
+      "gpt-4o-2024-11-20": {
+        "PROBE_OR_CONTEXT_BAD": 31,
+        "PROTOCOL_BOUNDARY": 89,
+        "SEMANTIC_RISK": 135
+      },
+      "gpt-5.4-mini-2026-03-17": {
+        "PROBE_OR_CONTEXT_BAD": 37,
+        "PROTOCOL_BOUNDARY": 89,
+        "SEMANTIC_RISK": 128,
+        "UNRESOLVED": 1
+      }
+    },
+    "models": [
+      "gpt-4o-2024-11-20",
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "num_models": 2,
+    "num_rows": 255,
+    "pairwise_all_label_cohen_kappa": {
+      "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.6967189802725134
+    },
+    "pairwise_model_judged_cohen_kappa": {
+      "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.1595925297113752
+    },
+    "protocol_boundary_rows": 89,
+    "subjudgment_mean_binary_cohen_kappa": 0.7859884167438098,
+    "subjudgment_mean_binary_cohen_kappa_by_field": {
+      "compressed_gap": 0.7611464968152866,
+      "probe_valid": 0.8437651156041406,
+      "witness_supported": 0.7530536378120021
+    },
+    "subjudgment_model_label_counts": {
+      "compressed_gap": {
+        "gpt-4o-2024-11-20": {
+          "NO": 119,
+          "YES": 136
+        },
+        "gpt-5.4-mini-2026-03-17": {
+          "NO": 99,
+          "YES": 156
+        }
+      },
+      "probe_valid": {
+        "gpt-4o-2024-11-20": {
+          "NO": 89,
+          "YES": 166
+        },
+        "gpt-5.4-mini-2026-03-17": {
+          "NO": 108,
+          "YES": 147
+        }
+      },
+      "witness_supported": {
+        "gpt-4o-2024-11-20": {
+          "NO": 98,
+          "YES": 157
+        },
+        "gpt-5.4-mini-2026-03-17": {
+          "NO": 119,
+          "YES": 136
+        }
+      }
+    },
+    "subjudgment_pairwise_binary_cohen_kappa": {
+      "compressed_gap": {
+        "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.7611464968152866
+      },
+      "probe_valid": {
+        "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.8437651156041406
+      },
+      "witness_supported": {
+        "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.7530536378120021
+      }
+    },
+    "synthetic_calibration": {
+      "cross_model_label_accuracy": 0.8333333333333334,
+      "cross_model_label_confusion": {
+        "PROBE_OR_CONTEXT_BAD": {
+          "PROBE_OR_CONTEXT_BAD": 30,
+          "PROTOCOL_BOUNDARY": 0,
+          "SEMANTIC_RISK": 2,
+          "UNRESOLVED": 8
+        },
+        "SEMANTIC_RISK": {
+          "PROBE_OR_CONTEXT_BAD": 0,
+          "PROTOCOL_BOUNDARY": 0,
+          "SEMANTIC_RISK": 20,
+          "UNRESOLVED": 0
+        }
+      },
+      "cross_model_label_correct": 50,
+      "model_label_accuracy": {
+        "gpt-4o-2024-11-20": 0.8333333333333334,
+        "gpt-5.4-mini-2026-03-17": 0.9666666666666667
+      },
+      "model_label_confusion": {
+        "gpt-4o-2024-11-20": {
+          "PROBE_OR_CONTEXT_BAD": {
+            "PROBE_OR_CONTEXT_BAD": 30,
+            "PROTOCOL_BOUNDARY": 0,
+            "SEMANTIC_RISK": 10,
+            "UNRESOLVED": 0
+          },
+          "SEMANTIC_RISK": {
+            "PROBE_OR_CONTEXT_BAD": 0,
+            "PROTOCOL_BOUNDARY": 0,
+            "SEMANTIC_RISK": 20,
+            "UNRESOLVED": 0
+          }
+        },
+        "gpt-5.4-mini-2026-03-17": {
+          "PROBE_OR_CONTEXT_BAD": {
+            "PROBE_OR_CONTEXT_BAD": 38,
+            "PROTOCOL_BOUNDARY": 0,
+            "SEMANTIC_RISK": 2,
+            "UNRESOLVED": 0
+          },
+          "SEMANTIC_RISK": {
+            "PROBE_OR_CONTEXT_BAD": 0,
+            "PROTOCOL_BOUNDARY": 0,
+            "SEMANTIC_RISK": 20,
+            "UNRESOLVED": 0
+          }
+        }
+      },
+      "model_label_correct": {
+        "gpt-4o-2024-11-20": 50,
+        "gpt-5.4-mini-2026-03-17": 58
+      },
+      "num_gold_rows": 60,
+      "subjudgment_accuracy": {
+        "compressed_gap": 0.8166666666666667,
+        "probe_valid": 0.95,
+        "witness_supported": 0.6666666666666666
+      },
+      "subjudgment_correct": {
+        "compressed_gap": 49,
+        "probe_valid": 57,
+        "witness_supported": 40
+      },
+      "subjudgment_gold_rows": {
+        "compressed_gap": 60,
+        "probe_valid": 60,
+        "witness_supported": 60
+      }
+    },
+    "synthetic_calibration_subjudgment_kappa": 0.6926818014027316,
+    "synthetic_calibration_subjudgment_kappa_by_field": {
+      "compressed_gap": 0.8666666666666667,
+      "probe_valid": 0.8392857142857142,
+      "witness_supported": 0.37209302325581384
+    },
+    "unresolved_rows": 46
+  }
+}

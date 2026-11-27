@@ -1,0 +1,4 @@
+# The method and every experiment run on the Python >= 3.12 standard library.
+# Only the two helper scripts below need packages:
+huggingface_hub[cli]   # scripts/fetch_assets.sh (datasets and model weights)
+vllm==0.34.0           # scripts/serve_models.sh (local OpenAI-compatible endpoints)

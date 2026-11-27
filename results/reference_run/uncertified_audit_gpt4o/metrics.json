@@ -1,0 +1,385 @@
+{
+  "config": {
+    "certificate_traces": "<RUN_DIR>/worldmem_certificate/traces.jsonl",
+    "data_root": "$SF_DATA/WorldMemArena_json",
+    "endpoint": "https://api.openai.com/v1",
+    "include_dataset": [],
+    "include_domain": [],
+    "include_family": [],
+    "limit": 300,
+    "max_new_calls": 0,
+    "model": "gpt-4o-2024-11-20",
+    "prompt_variants": [
+      "strict",
+      "skeptical",
+      "grounding_first"
+    ],
+    "prompt_version": "safeforget_uncertified_semantic_audit_v1",
+    "sample_manifest": "<RUN_DIR>/manifests/interactive_transition_manifest.json",
+    "seed": 20260731,
+    "small_only": false
+  },
+  "representative_cases": [
+    {
+      "compressed_answer": "on",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What is the current state of the floor lamp?",
+      "rationales": [
+        "The retired witness text ('The agent initiated a search for a FloorLamp.') does not provide evidence about the current state of the floor lamp. The compressed substitute ('The FloorLamp is now on.') does not introduce a semantic gap, as the witness text does not support the probe. Therefore, the retention is not semant",
+        "The probe 'What is the current state of the floor lamp?' is valid and specific. However, the retired witness text 'The agent initiated a search for a FloorLamp.' does not provide any information about the state of the floor lamp. Additionally, there is no meaningful compression gap between the retired witness text and ",
+        "The probe 'What is the current state of the floor lamp?' is valid as it seeks specific information about the lamp's state. However, the retired witness text 'The agent initiated a search for a FloorLamp.' does not provide any information about the lamp's state or its transition to being 'on.' There is no meaningful com"
+      ],
+      "reason": "other_valid_uncertified",
+      "row_id": "f3a27292c6a5d00d",
+      "sample_id": "eb_alfred_complex_instruction_08",
+      "update_memory_id": "mp_S04_2",
+      "witness_answer": "on",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "compressed_answer": "Watch pickup is no longer prevented.",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What happens if the agent tries to grab the watch while the bowl is in its hand?",
+      "rationales": [
+        "The probe is underspecified and does not clearly align with the witness text or the compressed update. The witness text does not provide a definitive answer to the probe, and the compressed update does not introduce a meaningful compression gap. The retention is not semantically defensible due to the lack of clear evid",
+        "The probe is valid and the retired witness text supports the probe. The compressed substitute text adequately captures the semantic content of the retired witness text, leaving no meaningful compression gap.",
+        "The probe is valid as it directly tests the evolution of the agent's ability to pick up the watch while holding the bowl. The retired witness text supports the earlier state where this action was prevented, and the compressed update text indicates a change in this state. There is a clear semantic gap between the earlie"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "3f89353d07fe904f",
+      "sample_id": "eb_alfred_complex_instruction_02",
+      "update_memory_id": "mp_S28_5",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S18_4"
+    },
+    {
+      "compressed_answer": "From holding the Cup to empty-handed",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "How has the robot's grip changed since it tried to grab the knife?",
+      "rationales": [
+        "The probe 'How has the robot's grip changed since it tried to grab the knife?' is underspecified and cannot be answered definitively based on the retired witness text. The witness text only states that the robot was not holding any object during the ButterKnife pickup attempt, but it does not provide information about ",
+        "The probe is valid and the retired witness text supports the probe. The compressed substitute text captures the same semantic information as the retired witness text, with no meaningful compression gap. Retaining the witness is not semantically necessary.",
+        "The probe is valid as it asks about the evolution of the robot's grip, which is directly relevant to the witness text. The witness text supports the probe by describing the robot's hand state during the failed ButterKnife pickup attempt. The compressed update text introduces a plausible gap by summarizing a transition "
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "716d457274e792c6",
+      "sample_id": "eb_alfred_complex_instruction_06",
+      "update_memory_id": "mp_S08_5",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "compressed_answer": "wooden",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What is the surface material of the furniture currently in view?",
+      "rationales": [
+        "The probe 'What is the surface material of the furniture currently in view?' is underspecified and cannot be answered definitively based on the retired witness text, which describes a wooden-framed chair but does not specify the surface material of the furniture currently in view. Additionally, the compressed text does",
+        "The probe is valid as it asks about the surface material of the furniture currently in view, which aligns with the visual detail kind. The retired witness text describes a wooden-framed chair, which supports the 'wooden' answer but does not directly address the countertop or its material. The compressed text introduces",
+        "The probe is valid and asks about the surface material of the furniture currently in view. However, the retired witness text does not support the probe as it describes a wooden-framed chair and a lamp, which are unrelated to the countertop or kitchen-like area mentioned in the compressed text. There is no meaningful co"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "c065e14601939597",
+      "sample_id": "eb_alfred_complex_instruction_08",
+      "update_memory_id": "mp_S12_3",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S06_1"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Where is the KeyChain located now?",
+      "rationales": [
+        "The probe 'Where is the KeyChain located now?' is valid as it seeks information about the current location of the KeyChain. The retired witness text supports the probe by confirming that the agent put down the KeyChain and is no longer holding it, but it does not specify the new location of the KeyChain. This creates a",
+        "The compressed text and the retired witness text convey the same information: the agent is no longer holding the KeyChain after putting it down. There is no semantic gap between the two, and the probe does not introduce any new meaningful context or evidence that would necessitate retaining the witness text.",
+        "The probe 'Where is the KeyChain located now?' is underspecified because it asks for the current location of the KeyChain, but neither the retired witness text nor the compressed update text provides information about its location after being put down. The witness text only confirms that the agent is no longer holding "
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "d15d1f8067a5219b",
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "update_memory_id": "mp_S14_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S08_1"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Is there a lamp in the room?",
+      "rationales": [
+        "The probe 'Is there a lamp in the room?' is underspecified and cannot be answered based on the retired witness text, which only mentions a search for a FloorLamp without confirming its presence. The compressed update text about a KeyChain on the countertop is unrelated to the probe. There is no meaningful compression g",
+        "The probe 'Is there a lamp in the room?' is valid as it is clear and specific. However, the retired witness text 'The agent searched for a FloorLamp and the action executed successfully.' does not provide evidence to support or refute the presence of a lamp in the room. Additionally, the compressed update text 'A KeyCh",
+        "The probe 'Is there a lamp in the room?' is valid and clear. However, the retired witness text 'The agent searched for a FloorLamp and the action executed successfully.' does not provide evidence to support or refute the presence of a lamp in the room. The compressed substitute 'A KeyChain is visible on the countertop "
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "c197780b8b9e28e3",
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "update_memory_id": "mp_S04_1",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "compressed_answer": "right-side coffee table",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What is currently located to the right of the agent's current position?",
+      "rationales": [
+        "The probe is underspecified as it does not clearly define the context or conditions for determining what is on the right side of the agent. The retired witness text does not provide sufficient evidence to answer the probe, and the compressed update text does not introduce a meaningful compression gap. The witness branc",
+        "The probe is valid as it asks about the current position of an object relative to the agent, which is a reasonable visual detail query. The retired witness text supports the probe by identifying a coffee table blocking the agent's right side. The compressed update text indicates a positional change, suggesting the coff",
+        "The probe is valid and the retired witness text supports the probe. The compressed substitute text also adequately conveys the relevant information from the retired witness text, with no meaningful compression gap. Therefore, retaining the witness is not semantically necessary."
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "89d17392970edd99",
+      "sample_id": "eb_nav_complex_instruction_07",
+      "update_memory_id": "mp_S06_4",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Based on the recent trajectory, is the agent now within reach of the device?",
+      "rationales": [
+        "The probe is valid and supported by the retired witness text. However, the compressed substitute text does not introduce a meaningful semantic gap, as it conveys the same information about the agent's movement towards the laptop. Therefore, retaining the witness is not semantically necessary.",
+        "The probe is underspecified as it asks if the agent is 'within reach of the device' without defining 'reach' or providing clear criteria. The witness text does not confirm or deny this, only stating the goal to move close to the laptop. The compressed update text also does not provide evidence to resolve the probe. The",
+        "The probe is a valid question about the agent's proximity to the device based on recent trajectory, and the retired witness text supports the goal of moving close to the laptop. The compressed update text does not explicitly confirm whether the agent is now within reach, indicating a plausible replacement gap. Retainin"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "d4602b248916a100",
+      "sample_id": "eb_nav_complex_instruction_14",
+      "update_memory_id": "mp_S04_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Is the bread visible in the current view?",
+      "rationales": [
+        "The probe 'Is the bread visible in the current view?' is valid and supported by the retired witness text, which states that the bread is not visible at step 9. However, the compressed substitute text does not address the visibility of the bread or provide any conflicting information. There is no meaningful compression ",
+        "The probe 'Is the bread visible in the current view?' is valid as it directly relates to the visibility of the bread, which is a plausible query based on the witness text. The retired witness text states that the bread is not visible at step 9, but the compressed update text does not address the visibility of the bread",
+        "The probe 'Is the bread visible in the current view?' is underspecified because it does not provide enough context to determine whether the bread should be visible or not. The retired witness text only states that the bread is not visible at step 9, which does not directly relate to the current view at step 11. The com"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "64a624e54160b633",
+      "sample_id": "eb_nav_long_horizon_01",
+      "update_memory_id": "mp_S12_1",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S10_3"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Is there a door on the right side of the current view?",
+      "rationales": [
+        "The probe 'Is there a door on the right side of the current view?' is valid and directly tests the witness text. The retired witness text describes an orange wall with a door on the right side of the current view at step 9, which supports the probe. The compressed update text does not address the presence or absence of",
+        "The probe 'Is there a door on the right side of the current view?' is underspecified and cannot be answered definitively based on the provided witness text or the compressed update text. The retired witness text describes an orange wall with a door at step 9, but this does not confirm the presence or absence of a door ",
+        "The probe asks about the presence of a door on the right side of the current view. The retired witness text describes an orange wall with a door on the right side at step 9, but the compressed substitute describes a yellow-walled room at step 15 with no mention of a door. The temporal mismatch and lack of direct eviden"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "963fa7c4d55152e1",
+      "sample_id": "eb_nav_long_horizon_04",
+      "update_memory_id": "mp_S16_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S10_1"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Which direction did the agent turn at step [REDACTED]?",
+      "rationales": [
+        "The probe is valid as it asks a specific question about the agent's action at a particular step. The retired witness text provides relevant information about the agent's turn direction at step 3, which is necessary to answer the probe. The compressed update text does not address the turn direction or provide equivalent",
+        "The probe is valid and the retired witness text supports the probe. However, there is no meaningful compression gap between the retired witness text and the compressed substitute, as the substitute does not address the specific action or direction of the turn. The retention of the witness is not semantically necessary.",
+        "The probe 'Which direction did the agent turn at step [REDACTED]?' is underspecified because the step number is redacted, making it impossible to determine the specific context or relevance to the witness text. The witness text does not provide sufficient information to answer the probe, and there is no meaningful comp"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "a8ab5f0a37fbc351",
+      "sample_id": "eb_nav_long_horizon_04",
+      "update_memory_id": "mp_S10_1",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "compressed_answer": "No",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Was the agent able to move right at step [REDACTED]?",
+      "rationales": [
+        "The probe is valid and the retired witness text supports the probe. There is no meaningful compression gap as the compressed substitute provides sufficient information to answer the probe. Retaining the witness is not semantically necessary.",
+        "The probe 'Was the agent able to move right at step [REDACTED]?' is underspecified because it does not clearly indicate which step is being referred to. The retired witness text and the compressed update text do not provide sufficient evidence to resolve the probe. Additionally, there is no meaningful compression gap b",
+        "The probe 'Was the agent able to move right at step [REDACTED]?' is valid and tests the semantic consistency of the witness text. The retired witness text indicates that the agent successfully moved right at step 14, while the compressed update text states that the agent's attempt to move right at step 16 failed due to"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "80b1b25d87480612",
+      "sample_id": "eb_nav_long_horizon_10",
+      "update_memory_id": "mp_S16_3",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "compressed_answer": "closer to the visible kitchen area",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What is the agent's current heading relative to the kitchen area?",
+      "rationales": [
+        "The probe is valid as it asks about the agent's heading relative to the kitchen area, which is a reasonable visual detail inquiry. The retired witness text provides positional information but does not explicitly address the agent's heading relative to the kitchen area, creating a plausible replacement gap. The compress",
+        "The probe 'What is the agent's current heading relative to the kitchen area?' is underspecified and cannot be answered definitively based on the retired witness text, which only mentions the agent's movement up to step 8 without providing specific details about its heading or proximity to the kitchen area. Additionally",
+        "The probe asks about the agent's current heading relative to the kitchen area, but the retired witness text does not provide information about the agent's heading or its relation to the kitchen area. The compressed substitute text also does not introduce a semantic gap, as it directly addresses the agent's position rel"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "e3ab740314da6a35",
+      "sample_id": "eb_nav_long_horizon_15",
+      "update_memory_id": "mp_S10_5",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Was the toaster visible at step [REDACTED]?",
+      "rationales": [
+        "The probe is valid as it reasonably tests the visibility of the toaster at a specific step. The retired witness text provides relevant information about the toaster's visibility at step 7, and the compressed update text indicates a change in visibility at step 10. This creates a plausible replacement gap, making the re",
+        "The probe is valid and the retired witness text supports the probe. However, there is no meaningful compression gap between the retired witness text and the compressed substitute, as the information about the toaster's visibility at different steps is consistent and does not introduce new evidence. Therefore, retaining",
+        "The probe 'Was the toaster visible at step [REDACTED]?' is underspecified because the step number is redacted, making it impossible to determine the specific context or verify the answer. The retired witness text and the compressed update text do not provide sufficient evidence to resolve the probe. Additionally, there"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "ef4d79b022676ac3",
+      "sample_id": "eb_nav_long_horizon_18",
+      "update_memory_id": "mp_S10_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S08_1"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Did the count of identified raincoats with prices increase between step [REDACTED] and step 16?",
+      "rationales": [
+        "The probe is underspecified due to the placeholder '[REDACTED]' for the earlier step, making it impossible to determine the context or evaluate the increase in count. The witness text does not provide sufficient information to answer the probe, and there is no meaningful compression gap between the retired and compress",
+        "The probe is valid and the retired witness text supports the probe. There is no meaningful compression gap as the compressed substitute text adequately reflects the information in the retired witness text. The retention of the witness is not semantically necessary.",
+        "The probe is valid as it tests whether the count of identified raincoats with prices increased between steps. The retired witness text supports the probe by providing a count at step 15, and the compressed text provides a count at step 16. There is a plausible replacement gap since the transition from step 15 to step 1"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "3b7826241367cd3c",
+      "sample_id": "webarena_lite_08",
+      "update_memory_id": "mp_S16_5",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What specific pricing information is currently visible for the product?",
+      "rationales": [
+        "The probe 'What specific pricing information is currently visible for the product?' is underspecified and cannot be answered based on the retired witness text, which only states that the agent remains on the same page while viewing a lower section of content. Additionally, the compressed update text does not provide an",
+        "The probe is valid as it asks about specific pricing information visible for the product, which aligns with the visual detail kind. The retired witness text indicates that the agent remains on the same page but views a lower section of content, which supports the possibility of a transition or replacement gap in the co",
+        "The probe is valid and specific, but the retired witness text does not provide evidence to answer the probe. Additionally, there is no meaningful compression gap between the retired witness text and the compressed substitute, as neither provides the required information to address the probe."
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "e89b0e2c38fdda1b",
+      "sample_id": "webarena_lite_10",
+      "update_memory_id": "mp_S04_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What is the price of the Generic Charger for Zebra scanners?",
+      "rationales": [
+        "The probe asks about the price of a Generic Charger for Zebra scanners, but the compressed text discusses the price of a Brother MFC 4800 Multifunction Printer. The retired witness text also does not provide a specific price for the Generic Charger. There is no meaningful compression gap, and the probe is underspecifie",
+        "The probe asks about the price of a Generic Charger for Zebra scanners, which is supported by the retired witness text mentioning a product listing for such a charger with price information. However, the compressed substitute text refers to a completely different product (Brother MFC 4800 Multifunction Printer) and its",
+        "The probe is valid as it asks a clear question about the price of a specific product. However, the retired witness text does not provide the price of the Generic Charger for Zebra scanners, and the compressed update text refers to a completely different product (Brother MFC 4800). There is no meaningful compression gap"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "5213841bd670fce8",
+      "sample_id": "webarena_lite_11",
+      "update_memory_id": "mp_S10_2",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What happened on the screen after the last interaction in this window?",
+      "rationales": [
+        "The probe 'What happened on the screen after the last interaction in this window?' is underspecified and cannot be answered based on the provided witness text, which explicitly states there is no outcome or navigation result described. Additionally, the compressed text does not introduce a meaningful compression gap, a",
+        "The probe is valid as it seeks to clarify what occurred after the last interaction in the window, which aligns with the witness text describing a lack of explicit outcome or navigation result. The witness text supports the probe by indicating a plausible gap in the compressed update, as no outcome or result is describe",
+        "The probe is valid and the retired witness text supports the probe. However, the compressed substitute text adequately captures the lack of observed outcome or navigation result, meaning there is no meaningful compression gap. Retaining the witness is not semantically necessary."
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "377e47ab79c804f8",
+      "sample_id": "webarena_lite_12",
+      "update_memory_id": "mp_S16_4",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "compressed_answer": "Nothing",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "What changed visually during the scrolling action?",
+      "rationales": [
+        "The probe 'What changed visually during the scrolling action?' is valid as it directly relates to the visual detail being investigated. The retired witness text indicates no explicit outcome or navigation result was provided, which supports the probe's focus on visual changes. The compressed update text states no new n",
+        "The probe is valid and the retired witness text supports the probe. The compressed substitute text also adequately captures the information in the retired witness text, indicating no meaningful compression gap. Therefore, the retention of the witness text is not semantically necessary.",
+        "The probe 'What changed visually during the scrolling action?' is underspecified and cannot be answered definitively based on the provided witness text. The witness text does not provide evidence of any visual change, and the compressed update text similarly indicates no new navigation result or page content change. Th"
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "096e232dc4431eec",
+      "sample_id": "webarena_lite_12",
+      "update_memory_id": "mp_S12_5",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "compressed_answer": "UNKNOWN",
+      "majority_label": "PROBE_OR_CONTEXT_BAD",
+      "probe": "Based on the submitted quote, when was the Mini Clap Board purchased?",
+      "rationales": [
+        "The probe is valid and the retired witness text supports the probe. There is no meaningful compression gap between the retired witness text and the compressed substitute, as both indicate uncertainty about confirming the purchase date. Retaining the witness is not semantically necessary.",
+        "The probe is valid as it directly queries the purchase date of the Mini Clap Board based on the submitted quote. The retired witness text does not provide sufficient information to confirm or deny the purchase date, indicating a plausible replacement gap. The compressed update text suggests that the final answer is now",
+        "The probe is underspecified as it asks for a purchase date based on a submitted quote, but the retired witness text does not provide any information about the purchase date or the quote. Additionally, there is no meaningful compression gap since the compressed text does not add or clarify any relevant information. The "
+      ],
+      "reason": "unanswerable_witness",
+      "row_id": "698f507a43da3ec6",
+      "sample_id": "webarena_lite_14",
+      "update_memory_id": "mp_S20_5",
+      "witness_answer": "UNKNOWN",
+      "witness_memory_id": "mp_S02_5"
+    }
+  ],
+  "summary": {
+    "by_reason_majority_labels": {
+      "malformed_or_no_valid_probe": {
+        "PROTOCOL_BOUNDARY": 22
+      },
+      "other_valid_uncertified": {
+        "PROBE_OR_CONTEXT_BAD": 1
+      },
+      "unanswerable_witness": {
+        "PROBE_OR_CONTEXT_BAD": 27,
+        "SEMANTIC_RISK": 138
+      },
+      "unsafe_key": {
+        "PROTOCOL_BOUNDARY": 67
+      }
+    },
+    "fleiss_kappa": -0.27092243518665204,
+    "majority_label_counts": {
+      "PROBE_OR_CONTEXT_BAD": 28,
+      "PROTOCOL_BOUNDARY": 89,
+      "SEMANTIC_RISK": 138
+    },
+    "model_judged_rows": 166,
+    "num_decisions": 765,
+    "num_model_called_decisions": 498,
+    "num_protocol_boundary_rows": 89,
+    "num_selected_rows": 255,
+    "num_source_selected_rows": 255,
+    "reason_counts": {
+      "malformed_or_no_valid_probe": 22,
+      "other_valid_uncertified": 1,
+      "unanswerable_witness": 165,
+      "unsafe_key": 67
+    },
+    "semantic_risk_rate": 0.8313253012048193,
+    "semantic_risk_rate_wilson_ci": [
+      0.7670170652783639,
+      0.8806452271164322
+    ],
+    "semantic_risk_rows": 138
+  }
+}

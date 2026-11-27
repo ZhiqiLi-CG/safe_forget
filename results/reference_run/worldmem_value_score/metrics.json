@@ -1,0 +1,2656 @@
+{
+  "config": {
+    "certificate_traces": "<RUN_DIR>/worldmem_certificate/traces.jsonl",
+    "data_root": "$SF_DATA/WorldMemArena_json",
+    "disable_thinking": true,
+    "endpoint": "http://127.0.0.1:8000/v1",
+    "limit": 0,
+    "max_tokens": 512,
+    "model": "qwen36-27b",
+    "prompt_version": "safeforget_write_time_value_score_v1",
+    "sample_manifest": "<RUN_DIR>/manifests/interactive_transition_manifest.json",
+    "temperature": 0.0
+  },
+  "scores": [
+    {
+      "sample_id": "eb_alfred_complex_instruction_01",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_01",
+      "score": 10.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_01",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_4",
+      "witness_memory_id": "mp_S14_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_01",
+      "score": 0.0,
+      "update_memory_id": "mp_S22_1",
+      "witness_memory_id": "mp_S20_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_01",
+      "score": 0.0,
+      "update_memory_id": "mp_S28_4",
+      "witness_memory_id": "mp_S26_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_1",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_02",
+      "score": 1.0,
+      "update_memory_id": "mp_S26_3",
+      "witness_memory_id": "mp_S18_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_02",
+      "score": 0.0,
+      "update_memory_id": "mp_S28_5",
+      "witness_memory_id": "mp_S18_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_03",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_03",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_03",
+      "score": 10.0,
+      "update_memory_id": "mp_S20_3",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_03",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_5",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_03",
+      "score": 10.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S10_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_04",
+      "score": 10.0,
+      "update_memory_id": "mp_S06_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_04",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_2",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_04",
+      "score": 10.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_04",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_04",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S10_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_05",
+      "score": 1.0,
+      "update_memory_id": "mp_S08_3",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_05",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_5",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_05",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_05",
+      "score": 0.0,
+      "update_memory_id": "mp_S24_4",
+      "witness_memory_id": "mp_S20_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_05",
+      "score": 2.0,
+      "update_memory_id": "mp_S28_3",
+      "witness_memory_id": "mp_S26_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_06",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_06",
+      "score": 9.0,
+      "update_memory_id": "mp_S14_1",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_06",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_06",
+      "score": 10.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_06",
+      "score": 8.0,
+      "update_memory_id": "mp_S22_5",
+      "witness_memory_id": "mp_S20_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_07",
+      "score": 9.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_07",
+      "score": 0.0,
+      "update_memory_id": "mp_S24_5",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_1",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_07",
+      "score": 10.0,
+      "update_memory_id": "mp_S24_4",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_08",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_08",
+      "score": 10.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S06_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_08",
+      "score": 8.0,
+      "update_memory_id": "mp_S10_1",
+      "witness_memory_id": "mp_S08_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_08",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S10_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_08",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_4",
+      "witness_memory_id": "mp_S16_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "score": 10.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "score": 8.0,
+      "update_memory_id": "mp_S06_2",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "score": 3.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S08_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_09",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_10",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_5",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_10",
+      "score": 8.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_10",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_4",
+      "witness_memory_id": "mp_S12_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_10",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_10",
+      "score": 2.0,
+      "update_memory_id": "mp_S20_5",
+      "witness_memory_id": "mp_S18_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_11",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_1",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_11",
+      "score": 10.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_11",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S10_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_11",
+      "score": 2.0,
+      "update_memory_id": "mp_S24_3",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_11",
+      "score": 2.0,
+      "update_memory_id": "mp_S22_4",
+      "witness_memory_id": "mp_S20_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_12",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_5",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_12",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_12",
+      "score": 8.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_12",
+      "score": 8.0,
+      "update_memory_id": "mp_S22_5",
+      "witness_memory_id": "mp_S22_1"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_13",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S22_2",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S10_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_13",
+      "score": 8.0,
+      "update_memory_id": "mp_S22_4",
+      "witness_memory_id": "mp_S20_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S12_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_14",
+      "score": 3.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "eb_alfred_complex_instruction_14",
+      "score": 1.0,
+      "update_memory_id": "mp_S20_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_01",
+      "score": 9.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_01",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_01",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_02",
+      "score": 8.0,
+      "update_memory_id": "mp_S12_2",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_02",
+      "score": 4.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S18_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_03",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_03",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_3",
+      "witness_memory_id": "mp_S04_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_03",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_03",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S12_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_03",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S16_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_04",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_5",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_04",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S06_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_04",
+      "score": 9.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_04",
+      "score": 1.0,
+      "update_memory_id": "mp_S12_4",
+      "witness_memory_id": "mp_S08_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_04",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_05",
+      "score": 10.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_05",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_3",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_05",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_05",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_2",
+      "witness_memory_id": "mp_S10_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_05",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S16_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_06",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_06",
+      "score": 9.0,
+      "update_memory_id": "mp_S06_3",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_06",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_06",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_06",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S18_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_07",
+      "score": 9.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S04_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_4",
+      "witness_memory_id": "mp_S14_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_07",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_2",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S18_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_08",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_08",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_08",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_5",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_08",
+      "score": 10.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_08",
+      "score": 10.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_09",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_09",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_09",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_5",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_09",
+      "score": 9.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_09",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S18_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_10",
+      "score": 7.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_10",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_3",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_10",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_10",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S08_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_10",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_11",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_11",
+      "score": 8.0,
+      "update_memory_id": "mp_S06_2",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_11",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S06_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_11",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_4",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_11",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S16_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_12",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_12",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S06_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_12",
+      "score": 8.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_4",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_12",
+      "score": 8.0,
+      "update_memory_id": "mp_S18_3",
+      "witness_memory_id": "mp_S18_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_13",
+      "score": 8.0,
+      "update_memory_id": "mp_S02_3",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_13",
+      "score": 9.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S10_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_13",
+      "score": 1.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S14_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_13",
+      "score": 1.0,
+      "update_memory_id": "mp_S18_4",
+      "witness_memory_id": "mp_S16_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_14",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S04_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_14",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_1",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_14",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_14",
+      "score": 1.0,
+      "update_memory_id": "mp_S18_2",
+      "witness_memory_id": "mp_S16_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_15",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_15",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_15",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_2",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_15",
+      "score": 1.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S12_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_15",
+      "score": 7.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S02_4",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_16",
+      "score": 1.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_16",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_5",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_17",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_17",
+      "score": 1.0,
+      "update_memory_id": "mp_S12_4",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_17",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S06_4"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_17",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_nav_complex_instruction_17",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_3",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_01",
+      "score": 10.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_01",
+      "score": 9.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_1",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_1",
+      "witness_memory_id": "mp_S10_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S18_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_02",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_02",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S06_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_02",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_03",
+      "score": 10.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_03",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_03",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_03",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_03",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_04",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_04",
+      "score": 9.0,
+      "update_memory_id": "mp_S06_3",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_04",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_1",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_04",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_1",
+      "witness_memory_id": "mp_S06_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_04",
+      "score": 8.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S10_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_05",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_5",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_05",
+      "score": 1.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_05",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S08_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_05",
+      "score": 8.0,
+      "update_memory_id": "mp_S12_2",
+      "witness_memory_id": "mp_S10_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_05",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_06",
+      "score": 1.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_06",
+      "score": 1.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_06",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_06",
+      "score": 6.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_06",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_07",
+      "score": 9.0,
+      "update_memory_id": "mp_S08_3",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_07",
+      "score": 7.0,
+      "update_memory_id": "mp_S10_5",
+      "witness_memory_id": "mp_S08_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S12_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S14_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_08",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_08",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S04_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_08",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_08",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S10_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_08",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S10_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_09",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_09",
+      "score": 9.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_09",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_1",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_09",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_09",
+      "score": 8.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S12_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_10",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_10",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_10",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_10",
+      "score": 7.0,
+      "update_memory_id": "mp_S18_2",
+      "witness_memory_id": "mp_S14_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_10",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_11",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_11",
+      "score": 1.0,
+      "update_memory_id": "mp_S14_4",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_11",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_11",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_4",
+      "witness_memory_id": "mp_S10_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_11",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_4",
+      "witness_memory_id": "mp_S18_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_12",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_12",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_4",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S14_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_4",
+      "witness_memory_id": "mp_S18_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_13",
+      "score": 9.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_13",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S06_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_13",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S10_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_13",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S12_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_14",
+      "score": 9.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_14",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S08_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_14",
+      "score": 9.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S14_3"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_15",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_15",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_15",
+      "score": 1.0,
+      "update_memory_id": "mp_S10_5",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_15",
+      "score": 1.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S10_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_15",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_16",
+      "score": 9.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_16",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_1",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_16",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S12_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_4",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_17",
+      "score": 9.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_17",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_17",
+      "score": 7.0,
+      "update_memory_id": "mp_S14_1",
+      "witness_memory_id": "mp_S08_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_17",
+      "score": 1.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_17",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S16_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_18",
+      "score": 0.0,
+      "update_memory_id": "mp_S02_3",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_18",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_2",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_18",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_1"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_18",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_5",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "eb_nav_long_horizon_18",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S16_2"
+    },
+    {
+      "sample_id": "webarena_lite_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "webarena_lite_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S24_3",
+      "witness_memory_id": "mp_S22_3"
+    },
+    {
+      "sample_id": "webarena_lite_01",
+      "score": 2.0,
+      "update_memory_id": "mp_S26_5",
+      "witness_memory_id": "mp_S24_3"
+    },
+    {
+      "sample_id": "webarena_lite_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "webarena_lite_02",
+      "score": 9.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "webarena_lite_02",
+      "score": 1.0,
+      "update_memory_id": "mp_S12_5",
+      "witness_memory_id": "mp_S10_3"
+    },
+    {
+      "sample_id": "webarena_lite_02",
+      "score": 2.0,
+      "update_memory_id": "mp_S20_3",
+      "witness_memory_id": "mp_S18_5"
+    },
+    {
+      "sample_id": "webarena_lite_02",
+      "score": 0.0,
+      "update_memory_id": "mp_S22_5",
+      "witness_memory_id": "mp_S20_5"
+    },
+    {
+      "sample_id": "webarena_lite_03",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_5",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "webarena_lite_03",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_5",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_03",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_3",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "webarena_lite_03",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_5",
+      "witness_memory_id": "mp_S08_1"
+    },
+    {
+      "sample_id": "webarena_lite_03",
+      "score": 1.0,
+      "update_memory_id": "mp_S18_4",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_04",
+      "score": 1.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "webarena_lite_04",
+      "score": 8.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_04",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "sample_id": "webarena_lite_04",
+      "score": 9.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "webarena_lite_04",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_05",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "webarena_lite_05",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "webarena_lite_05",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_05",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S12_3"
+    },
+    {
+      "sample_id": "webarena_lite_05",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_06",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_06",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S04_3"
+    },
+    {
+      "sample_id": "webarena_lite_06",
+      "score": 10.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_06",
+      "score": 10.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S12_3"
+    },
+    {
+      "sample_id": "webarena_lite_06",
+      "score": 10.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_07",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_07",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_07",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_07",
+      "score": 10.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S14_3"
+    },
+    {
+      "sample_id": "webarena_lite_07",
+      "score": 8.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_08",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S04_5"
+    },
+    {
+      "sample_id": "webarena_lite_08",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_5",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_08",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S12_3"
+    },
+    {
+      "sample_id": "webarena_lite_08",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S14_3"
+    },
+    {
+      "sample_id": "webarena_lite_08",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_09",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S04_5"
+    },
+    {
+      "sample_id": "webarena_lite_09",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "webarena_lite_09",
+      "score": 1.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_09",
+      "score": 1.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S12_3"
+    },
+    {
+      "sample_id": "webarena_lite_09",
+      "score": 9.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S14_3"
+    },
+    {
+      "sample_id": "webarena_lite_10",
+      "score": 1.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_10",
+      "score": 8.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "webarena_lite_10",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "webarena_lite_10",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "webarena_lite_10",
+      "score": 8.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S16_2"
+    },
+    {
+      "sample_id": "webarena_lite_11",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_11",
+      "score": 10.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "webarena_lite_11",
+      "score": 10.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_11",
+      "score": 10.0,
+      "update_memory_id": "mp_S10_5",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "webarena_lite_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_12",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_5",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "webarena_lite_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_1",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "webarena_lite_12",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "webarena_lite_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "webarena_lite_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "webarena_lite_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_3",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "webarena_lite_13",
+      "score": 0.0,
+      "update_memory_id": "mp_S14_3",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "sample_id": "webarena_lite_13",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "webarena_lite_14",
+      "score": 0.0,
+      "update_memory_id": "mp_S20_5",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_3",
+      "witness_memory_id": "mp_S10_4"
+    },
+    {
+      "sample_id": "webarena_lite_14",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_5",
+      "witness_memory_id": "mp_S10_5"
+    },
+    {
+      "sample_id": "webarena_lite_14",
+      "score": 2.0,
+      "update_memory_id": "mp_S20_3",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "sample_id": "webarena_lite_15",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "webarena_lite_15",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_15",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_3",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_15",
+      "score": 0.0,
+      "update_memory_id": "mp_S24_3",
+      "witness_memory_id": "mp_S22_3"
+    },
+    {
+      "sample_id": "webarena_lite_15",
+      "score": 2.0,
+      "update_memory_id": "mp_S30_4",
+      "witness_memory_id": "mp_S28_5"
+    },
+    {
+      "sample_id": "webarena_lite_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "webarena_lite_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S14_2"
+    },
+    {
+      "sample_id": "webarena_lite_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S26_5",
+      "witness_memory_id": "mp_S24_5"
+    },
+    {
+      "sample_id": "webarena_lite_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S40_5",
+      "witness_memory_id": "mp_S38_5"
+    },
+    {
+      "sample_id": "webarena_lite_16",
+      "score": 0.0,
+      "update_memory_id": "mp_S52_5",
+      "witness_memory_id": "mp_S50_5"
+    },
+    {
+      "sample_id": "webarena_lite_17",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_17",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "webarena_lite_17",
+      "score": 8.0,
+      "update_memory_id": "mp_S28_5",
+      "witness_memory_id": "mp_S10_2"
+    },
+    {
+      "sample_id": "webarena_lite_17",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_2",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "sample_id": "webarena_lite_17",
+      "score": 1.0,
+      "update_memory_id": "mp_S22_2",
+      "witness_memory_id": "mp_S20_2"
+    },
+    {
+      "sample_id": "webarena_lite_18",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_18",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_18",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "webarena_lite_18",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S14_4"
+    },
+    {
+      "sample_id": "webarena_lite_18",
+      "score": 0.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_4"
+    },
+    {
+      "sample_id": "webarena_lite_19",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "webarena_lite_19",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_19",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "webarena_lite_19",
+      "score": 3.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S04_5"
+    },
+    {
+      "sample_id": "webarena_lite_19",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "webarena_lite_20",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "webarena_lite_20",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_3",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "webarena_lite_20",
+      "score": 1.0,
+      "update_memory_id": "mp_S10_5",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_20",
+      "score": 2.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S12_5"
+    },
+    {
+      "sample_id": "webarena_lite_20",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_4"
+    },
+    {
+      "sample_id": "webarena_lite_21",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_4",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_21",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "webarena_lite_21",
+      "score": 1.0,
+      "update_memory_id": "mp_S18_3",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "webarena_lite_21",
+      "score": 2.0,
+      "update_memory_id": "mp_S20_4",
+      "witness_memory_id": "mp_S20_3"
+    },
+    {
+      "sample_id": "webarena_lite_22",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_5",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_22",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "webarena_lite_22",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_5",
+      "witness_memory_id": "mp_S10_5"
+    },
+    {
+      "sample_id": "webarena_lite_22",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "webarena_lite_22",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_5"
+    },
+    {
+      "sample_id": "webarena_lite_23",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "webarena_lite_23",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S06_4"
+    },
+    {
+      "sample_id": "webarena_lite_23",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_4",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "webarena_lite_23",
+      "score": 10.0,
+      "update_memory_id": "mp_S16_1",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "webarena_lite_23",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_5",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "webarena_lite_24",
+      "score": 0.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "webarena_lite_24",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_4",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "webarena_lite_24",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S06_4"
+    },
+    {
+      "sample_id": "webarena_lite_24",
+      "score": 0.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "webarena_lite_25",
+      "score": 1.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "webarena_lite_25",
+      "score": 10.0,
+      "update_memory_id": "mp_S18_2",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "webarena_lite_25",
+      "score": 8.0,
+      "update_memory_id": "mp_S22_4",
+      "witness_memory_id": "mp_S20_3"
+    },
+    {
+      "sample_id": "webarena_lite_25",
+      "score": 1.0,
+      "update_memory_id": "mp_S30_2",
+      "witness_memory_id": "mp_S26_5"
+    },
+    {
+      "sample_id": "webarena_lite_25",
+      "score": 1.0,
+      "update_memory_id": "mp_S36_5",
+      "witness_memory_id": "mp_S34_2"
+    },
+    {
+      "sample_id": "webarena_lite_26",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_26",
+      "score": 2.0,
+      "update_memory_id": "mp_S18_4",
+      "witness_memory_id": "mp_S12_4"
+    },
+    {
+      "sample_id": "webarena_lite_26",
+      "score": 8.0,
+      "update_memory_id": "mp_S74_5",
+      "witness_memory_id": "mp_S28_1"
+    },
+    {
+      "sample_id": "webarena_lite_26",
+      "score": 10.0,
+      "update_memory_id": "mp_S38_1",
+      "witness_memory_id": "mp_S34_3"
+    },
+    {
+      "sample_id": "webarena_lite_26",
+      "score": 1.0,
+      "update_memory_id": "mp_S50_5",
+      "witness_memory_id": "mp_S42_3"
+    },
+    {
+      "sample_id": "webarena_lite_27",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "webarena_lite_27",
+      "score": 1.0,
+      "update_memory_id": "mp_S24_3",
+      "witness_memory_id": "mp_S18_3"
+    },
+    {
+      "sample_id": "webarena_lite_27",
+      "score": 8.0,
+      "update_memory_id": "mp_S36_5",
+      "witness_memory_id": "mp_S34_2"
+    },
+    {
+      "sample_id": "webarena_lite_27",
+      "score": 8.0,
+      "update_memory_id": "mp_S58_3",
+      "witness_memory_id": "mp_S54_5"
+    },
+    {
+      "sample_id": "webarena_lite_27",
+      "score": 8.0,
+      "update_memory_id": "mp_S74_5",
+      "witness_memory_id": "mp_S72_2"
+    },
+    {
+      "sample_id": "webarena_lite_28",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_28",
+      "score": 0.0,
+      "update_memory_id": "mp_S06_1",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_28",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "webarena_lite_28",
+      "score": 8.0,
+      "update_memory_id": "mp_S16_2",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "webarena_lite_28",
+      "score": 2.0,
+      "update_memory_id": "mp_S20_3",
+      "witness_memory_id": "mp_S18_5"
+    },
+    {
+      "sample_id": "webarena_lite_29",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "webarena_lite_29",
+      "score": 8.0,
+      "update_memory_id": "mp_S06_3",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_29",
+      "score": 0.0,
+      "update_memory_id": "mp_S08_5",
+      "witness_memory_id": "mp_S06_5"
+    },
+    {
+      "sample_id": "webarena_lite_29",
+      "score": 8.0,
+      "update_memory_id": "mp_S16_4",
+      "witness_memory_id": "mp_S14_1"
+    },
+    {
+      "sample_id": "webarena_lite_29",
+      "score": 8.0,
+      "update_memory_id": "mp_S20_5",
+      "witness_memory_id": "mp_S18_2"
+    },
+    {
+      "sample_id": "webarena_lite_30",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_30",
+      "score": 2.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_30",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "webarena_lite_30",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "webarena_lite_30",
+      "score": 8.0,
+      "update_memory_id": "mp_S20_5",
+      "witness_memory_id": "mp_S18_2"
+    },
+    {
+      "sample_id": "webarena_lite_31",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_31",
+      "score": 0.0,
+      "update_memory_id": "mp_S36_5",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_31",
+      "score": 0.0,
+      "update_memory_id": "mp_S12_2",
+      "witness_memory_id": "mp_S12_1"
+    },
+    {
+      "sample_id": "webarena_lite_31",
+      "score": 1.0,
+      "update_memory_id": "mp_S22_5",
+      "witness_memory_id": "mp_S20_3"
+    },
+    {
+      "sample_id": "webarena_lite_31",
+      "score": 10.0,
+      "update_memory_id": "mp_S30_5",
+      "witness_memory_id": "mp_S24_5"
+    },
+    {
+      "sample_id": "webarena_lite_32",
+      "score": 8.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_32",
+      "score": 1.0,
+      "update_memory_id": "mp_S22_5",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "webarena_lite_32",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_5",
+      "witness_memory_id": "mp_S06_3"
+    },
+    {
+      "sample_id": "webarena_lite_32",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_3",
+      "witness_memory_id": "mp_S08_3"
+    },
+    {
+      "sample_id": "webarena_lite_32",
+      "score": 8.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_3"
+    },
+    {
+      "sample_id": "webarena_lite_33",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_33",
+      "score": 10.0,
+      "update_memory_id": "mp_S08_4",
+      "witness_memory_id": "mp_S06_1"
+    },
+    {
+      "sample_id": "webarena_lite_33",
+      "score": 1.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S14_1"
+    },
+    {
+      "sample_id": "webarena_lite_33",
+      "score": 0.0,
+      "update_memory_id": "mp_S26_1",
+      "witness_memory_id": "mp_S22_3"
+    },
+    {
+      "sample_id": "webarena_lite_33",
+      "score": 2.0,
+      "update_memory_id": "mp_S36_2",
+      "witness_memory_id": "mp_S32_3"
+    },
+    {
+      "sample_id": "webarena_lite_34",
+      "score": 8.0,
+      "update_memory_id": "mp_S06_2",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_34",
+      "score": 3.0,
+      "update_memory_id": "mp_S04_5",
+      "witness_memory_id": "mp_S02_4"
+    },
+    {
+      "sample_id": "webarena_lite_34",
+      "score": 8.0,
+      "update_memory_id": "mp_S06_1",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_34",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_2",
+      "witness_memory_id": "mp_S06_1"
+    },
+    {
+      "sample_id": "webarena_lite_34",
+      "score": 8.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_35",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_2"
+    },
+    {
+      "sample_id": "webarena_lite_35",
+      "score": 0.0,
+      "update_memory_id": "mp_S10_2",
+      "witness_memory_id": "mp_S04_4"
+    },
+    {
+      "sample_id": "webarena_lite_35",
+      "score": 2.0,
+      "update_memory_id": "mp_S26_2",
+      "witness_memory_id": "mp_S10_5"
+    },
+    {
+      "sample_id": "webarena_lite_35",
+      "score": 1.0,
+      "update_memory_id": "mp_S18_5",
+      "witness_memory_id": "mp_S16_2"
+    },
+    {
+      "sample_id": "webarena_lite_35",
+      "score": 1.0,
+      "update_memory_id": "mp_S30_5",
+      "witness_memory_id": "mp_S28_2"
+    },
+    {
+      "sample_id": "webarena_lite_36",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_36",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_3",
+      "witness_memory_id": "mp_S02_5"
+    },
+    {
+      "sample_id": "webarena_lite_36",
+      "score": 0.0,
+      "update_memory_id": "mp_S26_2",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_36",
+      "score": 2.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S08_4"
+    },
+    {
+      "sample_id": "webarena_lite_36",
+      "score": 8.0,
+      "update_memory_id": "mp_S30_3",
+      "witness_memory_id": "mp_S24_3"
+    },
+    {
+      "sample_id": "webarena_lite_37",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_37",
+      "score": 2.0,
+      "update_memory_id": "mp_S06_2",
+      "witness_memory_id": "mp_S04_2"
+    },
+    {
+      "sample_id": "webarena_lite_37",
+      "score": 2.0,
+      "update_memory_id": "mp_S12_1",
+      "witness_memory_id": "mp_S10_1"
+    },
+    {
+      "sample_id": "webarena_lite_37",
+      "score": 2.0,
+      "update_memory_id": "mp_S16_3",
+      "witness_memory_id": "mp_S14_5"
+    },
+    {
+      "sample_id": "webarena_lite_37",
+      "score": 8.0,
+      "update_memory_id": "mp_S20_3",
+      "witness_memory_id": "mp_S18_5"
+    },
+    {
+      "sample_id": "webarena_lite_38",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_1",
+      "witness_memory_id": "mp_S02_1"
+    },
+    {
+      "sample_id": "webarena_lite_38",
+      "score": 8.0,
+      "update_memory_id": "mp_S08_1",
+      "witness_memory_id": "mp_S04_1"
+    },
+    {
+      "sample_id": "webarena_lite_38",
+      "score": 8.0,
+      "update_memory_id": "mp_S24_3",
+      "witness_memory_id": "mp_S10_5"
+    },
+    {
+      "sample_id": "webarena_lite_38",
+      "score": 8.0,
+      "update_memory_id": "mp_S32_5",
+      "witness_memory_id": "mp_S26_5"
+    },
+    {
+      "sample_id": "webarena_lite_38",
+      "score": 2.0,
+      "update_memory_id": "mp_S36_5",
+      "witness_memory_id": "mp_S34_2"
+    },
+    {
+      "sample_id": "webarena_lite_39",
+      "score": 2.0,
+      "update_memory_id": "mp_S04_2",
+      "witness_memory_id": "mp_S02_3"
+    },
+    {
+      "sample_id": "webarena_lite_39",
+      "score": 8.0,
+      "update_memory_id": "mp_S08_2",
+      "witness_memory_id": "mp_S06_2"
+    },
+    {
+      "sample_id": "webarena_lite_39",
+      "score": 9.0,
+      "update_memory_id": "mp_S10_4",
+      "witness_memory_id": "mp_S08_5"
+    },
+    {
+      "sample_id": "webarena_lite_39",
+      "score": 8.0,
+      "update_memory_id": "mp_S14_5",
+      "witness_memory_id": "mp_S12_2"
+    },
+    {
+      "sample_id": "webarena_lite_39",
+      "score": 10.0,
+      "update_memory_id": "mp_S20_5",
+      "witness_memory_id": "mp_S18_2"
+    }
+  ],
+  "summary": {
+    "num_scored_witnesses": 437,
+    "score_bins": {
+      "0": 132,
+      "1": 36,
+      "10": 28,
+      "2": 151,
+      "3": 4,
+      "4": 1,
+      "6": 1,
+      "7": 5,
+      "8": 58,
+      "9": 21
+    },
+    "score_max": 10.0,
+    "score_mean": 3.0389016018306636,
+    "score_min": 0.0
+  }
+}

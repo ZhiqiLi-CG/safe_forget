@@ -1,0 +1,358 @@
+{
+  "config": {
+    "certificate_traces": "<RUN_DIR>/worldmem_certificate/traces.jsonl",
+    "data_root": "$SF_DATA/WorldMemArena_json",
+    "endpoint": "http://127.0.0.1:8012/v1",
+    "limit": 439,
+    "max_tokens": 64,
+    "model": "qwen3-vl-2b-instruct",
+    "prompt_version": "worldmem_raw_image_validation_v1",
+    "sample_manifest": "<RUN_DIR>/manifests/interactive_transition_manifest.json",
+    "seed": 20260731,
+    "selection_mode": "complete_witnesses",
+    "timeout": 120.0
+  },
+  "selected": 2634,
+  "summary": {
+    "by_family": {
+      "agent/embodied/eb_alfred_complex_instruction": {
+        "certificate_confusion": {
+          "FAIL": {
+            "FAIL": 22,
+            "PASS": 1,
+            "UNCERTIFIED": 2
+          },
+          "PASS": {
+            "FAIL": 6,
+            "PASS": 3,
+            "UNCERTIFIED": 0
+          },
+          "UNCERTIFIED": {
+            "FAIL": 21,
+            "PASS": 1,
+            "UNCERTIFIED": 14
+          }
+        },
+        "certificate_n": 70,
+        "certificate_preservation_agreement": 0.8857142857142857,
+        "certificate_preservation_agreement_count": 62,
+        "certificate_preservation_agreement_wilson95": [
+          0.7903556803979788,
+          0.9409394161329738
+        ],
+        "certificate_status_agreement": 0.5571428571428572,
+        "certificate_status_agreement_count": 39,
+        "certificate_status_agreement_wilson95": [
+          0.44083343136188763,
+          0.6675065829389943
+        ],
+        "confusion": {
+          "FAIL": {
+            "FAIL": 50,
+            "PASS": 9,
+            "UNCERTIFIED": 21
+          },
+          "PASS": {
+            "FAIL": 60,
+            "PASS": 59,
+            "UNCERTIFIED": 5
+          },
+          "UNCERTIFIED": {
+            "FAIL": 74,
+            "PASS": 3,
+            "UNCERTIFIED": 139
+          }
+        },
+        "image_preserve_rate": 0.830952380952381,
+        "image_witness_supported_rate": 0.6142857142857143,
+        "n": 420,
+        "preservation_agreement": 0.8166666666666667,
+        "preservation_agreement_count": 343,
+        "preservation_agreement_n": 420,
+        "preservation_agreement_wilson95": [
+          0.7768467143526182,
+          0.8507462354663707
+        ],
+        "status_agreement": 0.5904761904761905,
+        "status_agreement_count": 248,
+        "status_agreement_n": 420,
+        "status_agreement_wilson95": [
+          0.5428328731194674,
+          0.6364793982573866
+        ],
+        "text_preserve_rate": 0.7047619047619048,
+        "text_witness_supported_rate": 0.4928571428571429
+      },
+      "agent/embodied/eb_nav_complex_instruction": {
+        "certificate_confusion": {
+          "FAIL": {
+            "FAIL": 25,
+            "PASS": 6,
+            "UNCERTIFIED": 7
+          },
+          "PASS": {
+            "FAIL": 1,
+            "PASS": 5,
+            "UNCERTIFIED": 0
+          },
+          "UNCERTIFIED": {
+            "FAIL": 19,
+            "PASS": 2,
+            "UNCERTIFIED": 20
+          }
+        },
+        "certificate_n": 85,
+        "certificate_preservation_agreement": 0.8941176470588236,
+        "certificate_preservation_agreement_count": 76,
+        "certificate_preservation_agreement_wilson95": [
+          0.810862973602443,
+          0.9432882348404489
+        ],
+        "certificate_status_agreement": 0.5882352941176471,
+        "certificate_status_agreement_count": 50,
+        "certificate_status_agreement_wilson95": [
+          0.48200820902440994,
+          0.6868316137613121
+        ],
+        "confusion": {
+          "FAIL": {
+            "FAIL": 69,
+            "PASS": 40,
+            "UNCERTIFIED": 21
+          },
+          "PASS": {
+            "FAIL": 44,
+            "PASS": 134,
+            "UNCERTIFIED": 0
+          },
+          "UNCERTIFIED": {
+            "FAIL": 35,
+            "PASS": 15,
+            "UNCERTIFIED": 152
+          }
+        },
+        "image_preserve_rate": 0.6294117647058823,
+        "image_witness_supported_rate": 0.6607843137254902,
+        "n": 510,
+        "preservation_agreement": 0.8058823529411765,
+        "preservation_agreement_count": 411,
+        "preservation_agreement_n": 510,
+        "preservation_agreement_wilson95": [
+          0.7693204162956596,
+          0.8378705935408347
+        ],
+        "status_agreement": 0.696078431372549,
+        "status_agreement_count": 355,
+        "status_agreement_n": 510,
+        "status_agreement_wilson95": [
+          0.6548158887241545,
+          0.7344091175812905
+        ],
+        "text_preserve_rate": 0.6509803921568628,
+        "text_witness_supported_rate": 0.6039215686274509
+      },
+      "agent/embodied/eb_nav_long_horizon": {
+        "certificate_confusion": {
+          "FAIL": {
+            "FAIL": 37,
+            "PASS": 3,
+            "UNCERTIFIED": 9
+          },
+          "PASS": {
+            "FAIL": 7,
+            "PASS": 6,
+            "UNCERTIFIED": 0
+          },
+          "UNCERTIFIED": {
+            "FAIL": 8,
+            "PASS": 2,
+            "UNCERTIFIED": 18
+          }
+        },
+        "certificate_n": 90,
+        "certificate_preservation_agreement": 0.8666666666666667,
+        "certificate_preservation_agreement_count": 78,
+        "certificate_preservation_agreement_wilson95": [
+          0.7812588689264784,
+          0.9220539475642889
+        ],
+        "certificate_status_agreement": 0.6777777777777778,
+        "certificate_status_agreement_count": 61,
+        "certificate_status_agreement_wilson95": [
+          0.5756664407220551,
+          0.765333712728014
+        ],
+        "confusion": {
+          "FAIL": {
+            "FAIL": 108,
+            "PASS": 36,
+            "UNCERTIFIED": 40
+          },
+          "PASS": {
+            "FAIL": 34,
+            "PASS": 120,
+            "UNCERTIFIED": 0
+          },
+          "UNCERTIFIED": {
+            "FAIL": 26,
+            "PASS": 28,
+            "UNCERTIFIED": 148
+          }
+        },
+        "image_preserve_rate": 0.6592592592592592,
+        "image_witness_supported_rate": 0.6518518518518519,
+        "n": 540,
+        "preservation_agreement": 0.8185185185185185,
+        "preservation_agreement_count": 442,
+        "preservation_agreement_n": 540,
+        "preservation_agreement_wilson95": [
+          0.7837975825313653,
+          0.848739538571544
+        ],
+        "status_agreement": 0.6962962962962963,
+        "status_agreement_count": 376,
+        "status_agreement_n": 540,
+        "status_agreement_wilson95": [
+          0.6562355012361767,
+          0.7335838873505001
+        ],
+        "text_preserve_rate": 0.7148148148148148,
+        "text_witness_supported_rate": 0.6259259259259259
+      },
+      "agent/gui/webarena_lite": {
+        "certificate_confusion": {
+          "FAIL": {
+            "FAIL": 62,
+            "PASS": 8,
+            "UNCERTIFIED": 13
+          },
+          "PASS": {
+            "FAIL": 11,
+            "PASS": 15,
+            "UNCERTIFIED": 1
+          },
+          "UNCERTIFIED": {
+            "FAIL": 46,
+            "PASS": 4,
+            "UNCERTIFIED": 34
+          }
+        },
+        "certificate_n": 194,
+        "certificate_preservation_agreement": 0.8762886597938144,
+        "certificate_preservation_agreement_count": 170,
+        "certificate_preservation_agreement_wilson95": [
+          0.8225236614690048,
+          0.9154404471916611
+        ],
+        "certificate_status_agreement": 0.5721649484536082,
+        "certificate_status_agreement_count": 111,
+        "certificate_status_agreement_wilson95": [
+          0.5018055076371037,
+          0.6397218556676814
+        ],
+        "confusion": {
+          "FAIL": {
+            "FAIL": 172,
+            "PASS": 77,
+            "UNCERTIFIED": 34
+          },
+          "PASS": {
+            "FAIL": 93,
+            "PASS": 311,
+            "UNCERTIFIED": 5
+          },
+          "UNCERTIFIED": {
+            "FAIL": 167,
+            "PASS": 28,
+            "UNCERTIFIED": 277
+          }
+        },
+        "image_preserve_rate": 0.6426116838487973,
+        "image_witness_supported_rate": 0.7285223367697594,
+        "n": 1164,
+        "preservation_agreement": 0.8256013745704467,
+        "preservation_agreement_count": 961,
+        "preservation_agreement_n": 1164,
+        "preservation_agreement_wilson95": [
+          0.8027408692571945,
+          0.8463197567729108
+        ],
+        "status_agreement": 0.6529209621993127,
+        "status_agreement_count": 760,
+        "status_agreement_n": 1164,
+        "status_agreement_wilson95": [
+          0.6251104083641182,
+          0.6797254529376199
+        ],
+        "text_preserve_rate": 0.6486254295532646,
+        "text_witness_supported_rate": 0.5945017182130584
+      }
+    },
+    "certificate_confusion": {
+      "FAIL": {
+        "FAIL": 146,
+        "PASS": 18,
+        "UNCERTIFIED": 31
+      },
+      "PASS": {
+        "FAIL": 25,
+        "PASS": 29,
+        "UNCERTIFIED": 1
+      },
+      "UNCERTIFIED": {
+        "FAIL": 94,
+        "PASS": 9,
+        "UNCERTIFIED": 86
+      }
+    },
+    "certificate_n": 439,
+    "certificate_preservation_agreement": 0.8792710706150342,
+    "certificate_preservation_agreement_count": 386,
+    "certificate_preservation_agreement_wilson95": [
+      0.8454572746926805,
+      0.9065046006144271
+    ],
+    "certificate_status_agreement": 0.5945330296127562,
+    "certificate_status_agreement_count": 261,
+    "certificate_status_agreement_wilson95": [
+      0.5479759931708039,
+      0.63944993971355
+    ],
+    "confusion": {
+      "FAIL": {
+        "FAIL": 399,
+        "PASS": 162,
+        "UNCERTIFIED": 116
+      },
+      "PASS": {
+        "FAIL": 231,
+        "PASS": 624,
+        "UNCERTIFIED": 10
+      },
+      "UNCERTIFIED": {
+        "FAIL": 302,
+        "PASS": 74,
+        "UNCERTIFIED": 716
+      }
+    },
+    "image_preserve_rate": 0.6735003796507213,
+    "image_witness_supported_rate": 0.6814730447987851,
+    "n": 2634,
+    "preservation_agreement": 0.8189066059225513,
+    "preservation_agreement_count": 2157,
+    "preservation_agreement_n": 2634,
+    "preservation_agreement_wilson95": [
+      0.8037387958629477,
+      0.8331455416954562
+    ],
+    "status_agreement": 0.6602126044039484,
+    "status_agreement_count": 1739,
+    "status_agreement_n": 2634,
+    "status_agreement_wilson95": [
+      0.641902817962132,
+      0.6780557420969708
+    ],
+    "text_preserve_rate": 0.6716021260440395,
+    "text_witness_supported_rate": 0.5865603644646925
+  }
+}

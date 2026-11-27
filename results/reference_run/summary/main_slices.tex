@@ -1,0 +1,22 @@
+% Compact WorldMemArena slice summary (python -m safeforget summarize).
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.30\textwidth}rrr@{}}
+\toprule
+Slice & $n$ & \safe $-$ compressed state & \safe $-$ FAIL-retain \\
+\midrule
+ALFRED complex instruction & 73 & +0.2043 & +0.0765 \\
+Navigation complex instruction & 102 & +0.2443 & +0.1152 \\
+Navigation long horizon & 103 & +0.2366 & +0.1160 \\
+WebArena Lite & 174 & +0.2255 & +0.0594 \\
+CMR & 110 & +0.2098 & +0.0841 \\
+DU & 122 & +0.2705 & +0.1311 \\
+MC & 80 & +0.4625 & +0.1313 \\
+TTL & 140 & +0.0739 & +0.0276 \\
+\bottomrule
+\end{tabular}
+\caption{Generated main slice summary for WorldMem impacted hard updates. Every row has a strictly positive paired-bootstrap lower bound; Appendix~\ref{tab:positive-slices} gives the full confidence intervals.}
+\label{tab:slice-main}
+\end{table*}

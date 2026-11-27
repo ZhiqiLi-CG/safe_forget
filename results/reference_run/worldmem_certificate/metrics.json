@@ -1,0 +1,41 @@
+{
+  "avg_executor_latency_ms": 79.66466865787551,
+  "avg_generator_latency_ms": 1714.1027097839892,
+  "config": {
+    "data_root": "$SF_DATA/WorldMemArena_json",
+    "executor_endpoint": "http://127.0.0.1:8002/v1",
+    "executor_model": "gemma-4-31b-it",
+    "generator_endpoint": "http://127.0.0.1:8002/v1",
+    "generator_model": "gemma-4-31b-it",
+    "include_dataset": [],
+    "include_domain": [],
+    "include_family": [],
+    "limit_samples": 120,
+    "limit_updates": -1,
+    "max_probes": 2,
+    "pairs_per_sample": 5,
+    "probe_seeds": [
+      20260730,
+      20260731,
+      20260732
+    ],
+    "prompt_version": "worldmem_executable_certificate_v1",
+    "resume": true,
+    "sample_manifest": "<RUN_DIR>/manifests/interactive_transition_manifest.json",
+    "selection": "sample_grouped",
+    "small_only": false,
+    "temperature": 0.0,
+    "timeout": 120.0
+  },
+  "forbidden_terms_removed_total": 287,
+  "num_executed_probes": 2693,
+  "num_prepared_probes": 2634,
+  "num_samples": 88,
+  "num_update_witness_pairs": 1317,
+  "records_with_forbidden_terms_removed": 247,
+  "status_counts": {
+    "FAIL": 573,
+    "PASS": 1431,
+    "UNCERTIFIED": 689
+  }
+}

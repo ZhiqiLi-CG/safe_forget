@@ -1,0 +1,181 @@
+{
+  "config": {
+    "endpoint": "https://api.openai.com/v1",
+    "models": [
+      "gpt-4o-2024-11-20",
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "prompt_variants": [
+      "strict",
+      "skeptical",
+      "grounding_first"
+    ],
+    "prompt_version": "safeforget_uncertified_semantic_audit_v1",
+    "repeats": 10,
+    "synthetic_version": "audit_calibration_v1"
+  },
+  "summary": {
+    "agreement_rate": 0.8666666666666667,
+    "agreement_rows": 52,
+    "high_confidence_model_judged_rows": 52,
+    "high_confidence_probe_or_context_bad_rows": 30,
+    "high_confidence_semantic_rate": 0.4230769230769231,
+    "high_confidence_semantic_rate_wilson_ci": [
+      0.2986784790886045,
+      0.558059150205685
+    ],
+    "high_confidence_semantic_rows": 22,
+    "label_counts": {
+      "PROBE_OR_CONTEXT_BAD": 30,
+      "SEMANTIC_RISK": 22,
+      "UNRESOLVED": 8
+    },
+    "mean_all_label_cohen_kappa": 0.7333333333333334,
+    "mean_model_judged_cohen_kappa": 0.7333333333333334,
+    "model_label_counts": {
+      "gpt-4o-2024-11-20": {
+        "PROBE_OR_CONTEXT_BAD": 30,
+        "SEMANTIC_RISK": 30
+      },
+      "gpt-5.4-mini-2026-03-17": {
+        "PROBE_OR_CONTEXT_BAD": 38,
+        "SEMANTIC_RISK": 22
+      }
+    },
+    "models": [
+      "gpt-4o-2024-11-20",
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "num_models": 2,
+    "num_rows": 60,
+    "pairwise_all_label_cohen_kappa": {
+      "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.7333333333333334
+    },
+    "pairwise_model_judged_cohen_kappa": {
+      "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.7333333333333334
+    },
+    "protocol_boundary_rows": 0,
+    "subjudgment_mean_binary_cohen_kappa": 0.6926818014027316,
+    "subjudgment_mean_binary_cohen_kappa_by_field": {
+      "compressed_gap": 0.8666666666666667,
+      "probe_valid": 0.8392857142857142,
+      "witness_supported": 0.37209302325581384
+    },
+    "subjudgment_model_label_counts": {
+      "compressed_gap": {
+        "gpt-4o-2024-11-20": {
+          "NO": 30,
+          "YES": 30
+        },
+        "gpt-5.4-mini-2026-03-17": {
+          "NO": 28,
+          "YES": 32
+        }
+      },
+      "probe_valid": {
+        "gpt-4o-2024-11-20": {
+          "NO": 10,
+          "YES": 50
+        },
+        "gpt-5.4-mini-2026-03-17": {
+          "NO": 13,
+          "YES": 47
+        }
+      },
+      "witness_supported": {
+        "gpt-4o-2024-11-20": {
+          "NO": 10,
+          "YES": 50
+        },
+        "gpt-5.4-mini-2026-03-17": {
+          "NO": 28,
+          "YES": 32
+        }
+      }
+    },
+    "subjudgment_pairwise_binary_cohen_kappa": {
+      "compressed_gap": {
+        "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.8666666666666667
+      },
+      "probe_valid": {
+        "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.8392857142857142
+      },
+      "witness_supported": {
+        "gpt-4o-2024-11-20__gpt-5.4-mini-2026-03-17": 0.37209302325581384
+      }
+    },
+    "synthetic_calibration": {
+      "cross_model_label_accuracy": 0.8333333333333334,
+      "cross_model_label_confusion": {
+        "PROBE_OR_CONTEXT_BAD": {
+          "PROBE_OR_CONTEXT_BAD": 30,
+          "PROTOCOL_BOUNDARY": 0,
+          "SEMANTIC_RISK": 2,
+          "UNRESOLVED": 8
+        },
+        "SEMANTIC_RISK": {
+          "PROBE_OR_CONTEXT_BAD": 0,
+          "PROTOCOL_BOUNDARY": 0,
+          "SEMANTIC_RISK": 20,
+          "UNRESOLVED": 0
+        }
+      },
+      "cross_model_label_correct": 50,
+      "model_label_accuracy": {
+        "gpt-4o-2024-11-20": 0.8333333333333334,
+        "gpt-5.4-mini-2026-03-17": 0.9666666666666667
+      },
+      "model_label_confusion": {
+        "gpt-4o-2024-11-20": {
+          "PROBE_OR_CONTEXT_BAD": {
+            "PROBE_OR_CONTEXT_BAD": 30,
+            "PROTOCOL_BOUNDARY": 0,
+            "SEMANTIC_RISK": 10,
+            "UNRESOLVED": 0
+          },
+          "SEMANTIC_RISK": {
+            "PROBE_OR_CONTEXT_BAD": 0,
+            "PROTOCOL_BOUNDARY": 0,
+            "SEMANTIC_RISK": 20,
+            "UNRESOLVED": 0
+          }
+        },
+        "gpt-5.4-mini-2026-03-17": {
+          "PROBE_OR_CONTEXT_BAD": {
+            "PROBE_OR_CONTEXT_BAD": 38,
+            "PROTOCOL_BOUNDARY": 0,
+            "SEMANTIC_RISK": 2,
+            "UNRESOLVED": 0
+          },
+          "SEMANTIC_RISK": {
+            "PROBE_OR_CONTEXT_BAD": 0,
+            "PROTOCOL_BOUNDARY": 0,
+            "SEMANTIC_RISK": 20,
+            "UNRESOLVED": 0
+          }
+        }
+      },
+      "model_label_correct": {
+        "gpt-4o-2024-11-20": 50,
+        "gpt-5.4-mini-2026-03-17": 58
+      },
+      "num_gold_rows": 60,
+      "subjudgment_accuracy": {
+        "compressed_gap": 0.8166666666666667,
+        "probe_valid": 0.95,
+        "witness_supported": 0.6666666666666666
+      },
+      "subjudgment_correct": {
+        "compressed_gap": 49,
+        "probe_valid": 57,
+        "witness_supported": 40
+      },
+      "subjudgment_gold_rows": {
+        "compressed_gap": 60,
+        "probe_valid": 60,
+        "witness_supported": 60
+      }
+    },
+    "unresolved_rows": 8
+  }
+}
