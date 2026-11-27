@@ -126,7 +126,7 @@ bash scripts/run_all.sh runs/run1
 ```
 
 About 2 hours for 30 resumable steps: the certificate (45 min), the gate and the offline replays, answer accuracy,
-seed replays, second verifier, raw-image replay, audits of `UNCERTIFIED` rows, route-leak attacks, MemEye, then the
+seed replays, second verifier, replay on the original images, audits of `UNCERTIFIED` rows, route-leak attacks, MemEye, then the
 summary and the comparison with the paper. The OpenAI steps (about 12 min) run when the one-line key file
 `SF_OPENAI_KEY_FILE` (default `openai_api_key`, git-ignored) exists; the key is passed through the environment and
 never written anywhere. `ONLY=<regex>` restricts the run to matching steps; rerunning the same command resumes.
@@ -167,12 +167,12 @@ Output files are relative to the run directory. Every number also appears in `su
 | Table 9, metamorphic checks | `metamorphic` | `verifier_metamorphic_checks/metrics.json` |
 | Table 10, write-time cost | `certify` | `worldmem_certificate/metrics.json` |
 | Table 11, probe-budget replay | `probe-budget` | `worldmem_probe_budget/metrics.json` |
-| Table 12, certificate inventory | `certify`, `summarize` | `summary/summary.json` (`certificate_inventory`) |
+| Table 12, certificate counts | `certify`, `summarize` | `summary/summary.json` (`certificate_inventory`) |
 | Table 13, full hard-update split | `gate` | `worldmem_gate/metrics.json` |
 | Tables 14-15, single-seed replays | `seed-replays` | `worldmem_seed_replays/metrics.json` |
 | Tables 16-17, independent verifier | `second-verifier` | `worldmem_second_verifier/metrics.json`, `gate_metrics.json` |
 | Table 18, answer accuracy by evidence hit | `answer-accuracy` | `worldmem_answer_accuracy/metrics.json` |
-| Table 19, raw-image certificate replay | `raw-image` | `worldmem_raw_image_certificate/metrics.json` |
+| Table 19, replay on the original images | `raw-image` | `worldmem_raw_image_certificate/metrics.json` |
 | Tables 20-21, selected witness sets | `budget-controls` | `worldmem_budget_controls/metrics.json` |
 | Table 22, `UNCERTIFIED` reason ablation | `reason-ablation` | `uncertified_reason_ablation/metrics.json`, `reason_ablation.tex` |
 | Table 23, audits of `UNCERTIFIED` rows | `uncertified-audit`, `audit-committee`, `audit-calibration`, `audit-gpt` | `uncertified_audit_*/metrics.json` |

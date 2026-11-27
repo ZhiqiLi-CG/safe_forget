@@ -20,7 +20,7 @@ to a command for its options. Paths use `$SF_DATA` (datasets, see `scripts/env.s
 | --- | --- | --- |
 | Probe generator, executor, WorldMemArena answerer, MemEye answerer, audit of UNCERTIFIED rows | `gemma-4-31b-it` | `:8002` |
 | Value score, second verifier, answer judge, audit of UNCERTIFIED rows, route-leak attacker | `qwen36-27b`, thinking mode off | `:8000` |
-| Raw-image executor | `qwen3-vl-2b-instruct` | `:8012` |
+| Executor on the original images | `qwen3-vl-2b-instruct` | `:8012` |
 | Audit of UNCERTIFIED rows, audit calibration, route-leak attacker | `gpt-4o-2024-11-20`, `gpt-5.4-mini-2026-03-17` | OpenAI API |
 
 Temperature 0 everywhere except the best-of-5 route-leak attacks (temperature 0.7, 5 attempts). No decoding seed is
@@ -90,7 +90,7 @@ same-count policies spend that budget over all candidate witnesses of the sample
 Question splits: `hard_update` (update question types), `certified_sample_hard_update` (hard-update questions of the
 samples that have a certificate), `impacted_hard_update` (gold evidence contains a candidate witness).
 
-### Raw-image replay
+### Replay on the original images
 
 The certificate uses the witness text exported by the benchmark. `safeforget raw-image` executes the probes of all
 439 candidate witnesses against the original images with Qwen3-VL (`--limit 439 --selection-mode
